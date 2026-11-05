@@ -178,7 +178,7 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | User Posts | $0.003/page | [substack-user-posts.md](endpoints/substack-user-posts.md) |
 | User Activity | $0.003/page | [substack-user-activity.md](endpoints/substack-user-activity.md) |
 | Publication Details | $0.003/request | [substack-publication.md](endpoints/substack-publication.md) |
-| Publication Posts | $0.003/request | [substack-publication-posts.md](endpoints/substack-publication-posts.md) |
+| Publication Posts | $0.003/page | [substack-publication-posts.md](endpoints/substack-publication-posts.md) |
 | Publication Recommendations | $0.003/request | [substack-publication-recommendations.md](endpoints/substack-publication-recommendations.md) |
 | Post Details | $0.003/request | [substack-post.md](endpoints/substack-post.md) |
 | Post Comments | $0.003/request | [substack-post-comments.md](endpoints/substack-post-comments.md) |

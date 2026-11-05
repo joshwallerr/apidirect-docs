@@ -1,6 +1,6 @@
 # Substack Publication Posts
 
-Get a publication's posts, newest first, top or most discussed, or search them by keyword. Returns post title, author, publication date, engagement, paywall status, word count and tags.
+Get a publication's posts, newest first, top or most discussed, or search them by keyword. Returns post title, author, publication date, engagement, paywall status, word count and tags. Supports fetching multiple pages in a single API call.
 
 ## Endpoint
 
@@ -8,7 +8,7 @@ Get a publication's posts, newest first, top or most discussed, or search them b
 GET /v1/substack/publication/posts
 ```
 
-**Price:** $0.003 per request
+**Price:** $0.003 per page
 **Free tier:** 50 requests/month
 
 ## Parameters
@@ -19,8 +19,8 @@ GET /v1/substack/publication/posts
 | `query` | No | Only posts matching this keyword or phrase (max 500 characters), most relevant first. `sort_by` is ignored when `query` is set |
 | `sort_by` | No | Sort order: `most_recent`, `top`, `discussions` (default: `most_recent`) |
 | `podcasts_only` | No | Set to `true` to return only podcast episodes, the publication's podcast feed. Works with the `most_recent` archive only |
-| `page` | No | Page number (default: 1). 20 posts per page |
-| `get_sentiment` | No | Set to `true` to add AI emotion analysis (Plutchik's Wheel) to each result. Adds +$0.001 per request to the cost. Returns emotion scores, dominant emotion, intensity, and polarity. |
+| `pages` | No | Number of pages to fetch, 1-100 (default: 1). Each page returns up to 20 posts; you are billed per page returned. |
+| `get_sentiment` | No | Set to `true` to add AI emotion analysis (Plutchik's Wheel) to each result. Adds +$0.001 per page to the cost. Returns emotion scores, dominant emotion, intensity, and polarity. |
 
 ## Response Fields
 
@@ -71,8 +71,7 @@ GET /v1/substack/publication/posts
 | `sort_by` | string | The sort order used (`relevance` when `query` is set) |
 | `query` | string/null | The keyword filter used, null when none |
 | `podcasts_only` | boolean | Whether only podcast episodes were requested |
-| `page` | integer | Current page number |
-| `has_next_page` | boolean | Whether another page exists |
+| `pages` | integer | Number of pages returned |
 | `count` | integer | Number of posts returned |
 
 ## Example Request
@@ -80,7 +79,7 @@ GET /v1/substack/publication/posts
 ### cURL
 
 ```bash
-curl "https://apidirect.io/v1/substack/publication/posts?publication=lenny&sort_by=most_recent&page=1" \
+curl "https://apidirect.io/v1/substack/publication/posts?publication=lenny&sort_by=most_recent&pages=1" \
   -H "X-API-Key: YOUR_API_KEY"
 ```
 
@@ -92,7 +91,7 @@ import requests
 response = requests.get(
     "https://apidirect.io/v1/substack/publication/posts",
     headers={"X-API-Key": "YOUR_API_KEY"},
-    params={"publication": "lenny", "sort_by": "most_recent", "page": 1}
+    params={"publication": "lenny", "sort_by": "most_recent", "pages": 1}
 )
 print(response.json())
 ```
@@ -102,8 +101,7 @@ print(response.json())
 ```json
 {
   "count": 20,
-  "has_next_page": true,
-  "page": 1,
+  "pages": 1,
   "podcasts_only": false,
   "posts": [
     {
