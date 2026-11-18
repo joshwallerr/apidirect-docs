@@ -20,6 +20,7 @@ GET /v1/facebook/videos
 | `start_date` | No | Filter videos from this date onward (format: `YYYY-MM-DD`) |
 | `end_date` | No | Filter videos up to this date (format: `YYYY-MM-DD`) |
 | `sort_by` | No | Sort order: `most_recent` or `relevance` (default: `relevance`) |
+| `cursor` | No | Cursor from a previous response, to fetch the next pages (send the same query and filters). Valid for 30 minutes. |
 | `get_sentiment` | No | Set to `true` to add AI emotion analysis (Plutchik's Wheel) to each result. Adds +$0.001 per page to the cost. Returns emotion scores, dominant emotion, intensity, and polarity. |
 
 ## Response Fields
@@ -43,6 +44,7 @@ GET /v1/facebook/videos
 | `videos[].sentiment.polarity` | string | Overall sentiment polarity: `positive`, `negative`, or `neutral`. |
 | `count` | integer | Number of videos returned |
 | `pages` | integer | Number of pages fetched |
+| `cursor` | string/null | Cursor for the next pages (null when there are no more) |
 
 ## Example Request
 
@@ -123,6 +125,7 @@ print(response.json())
     }
   ],
   "count": 3,
-  "pages": 1
+  "pages": 1,
+  "cursor": "fbc_fQM8rDTDxUuQxyPOk3Zt9w"
 }
 ```
