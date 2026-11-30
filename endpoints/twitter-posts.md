@@ -43,7 +43,9 @@ GET /v1/twitter/posts
 | `posts[].views` | integer/null | Number of views (`null` when unavailable) |
 | `posts[].author_followers` | integer | Author's follower count |
 | `posts[].author_verified` | boolean | Whether the author is verified (blue checkmark) |
+| `posts[].author_location` | string/null | Location on the author's profile, as they wrote it (empty if they set none; `null` when it isn't available) |
 | `posts[].lang` | string | Tweet language code (e.g., `"en"`) |
+| `posts[].location` | object/null | Place the tweet is tagged with: `id`, `name`, `place_type`, `country_code` (ISO 3166-1 alpha-2). `name` can be in the local language. `null` when the tweet has no tagged place or it isn't available |
 | `posts[].is_reply` | boolean | Whether the tweet is a reply |
 | `posts[].is_quote` | boolean | Whether the tweet is a quote tweet |
 | `posts[].hashtags` | string[] | Hashtags used in the tweet |
@@ -106,7 +108,9 @@ print(response.json())
       "views": 18420,
       "author_followers": 5243,
       "author_verified": false,
+      "author_location": "Mumbai, India",
       "lang": "en",
+      "location": {"id": "7929cea6bd5b32bd", "name": "Mumbai", "place_type": "city", "country_code": "IN"},
       "is_reply": false,
       "is_quote": false,
       "hashtags": ["AI", "MachineLearning"],

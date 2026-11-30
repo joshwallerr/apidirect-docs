@@ -56,7 +56,7 @@ GET /v1/instagram/highlight/stories
 | `stories[].video_duration` | number/null | Video length in seconds (`null` for images) |
 | `stories[].width` | integer | Media width in pixels |
 | `stories[].height` | integer | Media height in pixels |
-| `stories[].location` | object/null | Geotag: `name`, `city`, `lat`, `lng` (or `null`) |
+| `stories[].location` | object/null | Geotag: `id` (Instagram's location id), `name`, `city`, `lat`, `lng` (or `null`) |
 | `stories[].tagged_users` | array | Users tagged in the story (`username`, `full_name`, `user_id`) |
 | `stories[].mentions` | string[] | Usernames mentioned in the story |
 | `stories[].links` | array | Link stickers (`url`, `title`) |

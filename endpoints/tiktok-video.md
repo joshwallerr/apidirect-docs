@@ -29,6 +29,7 @@ Provide exactly one of `url` or `video_id`.
 | `video.url` | string | Link to the video |
 | `video.title` | string | Video caption |
 | `video.region` | string | 2-letter region code the video was posted from |
+| `video.location` | object/null | Place the video is tagged with: `id`, `name`, `city`, `address`, `lat`, `lng`. `null` when the video has no tagged place or it isn't available |
 | `video.date` | string | Date and time the video was published |
 | `video.date_timestamp` | integer/null | Unix timestamp of the publish date |
 | `video.duration` | integer | Video length in seconds |
@@ -103,6 +104,7 @@ curl "https://apidirect.io/v1/tiktok/video?video_id=7516594811734854943" \
     "url": "https://www.tiktok.com/@tiktok/video/7516594811734854943",
     "title": "🌈🐬🦄 life after @Zara Larsson Symphony vocals 🌈🐬🦄",
     "region": "US",
+    "location": {"id": "42203860797713198", "name": "Gitano NYC Mexican Restaurant", "city": "New York City", "address": "89 South St, Pier 17, New York City, NY, 10038, United States", "lat": 40.705243, "lng": -74.00126},
     "date": "2025-06-16 17:07:10",
     "date_timestamp": 1750093630,
     "duration": 66,

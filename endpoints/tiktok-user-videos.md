@@ -38,6 +38,7 @@ Provide exactly one of `username`, `user_id`, or `url`.
 | `videos[].domain` | string | `"tiktok.com"` |
 | `videos[].snippet` | string | Video caption text |
 | `videos[].region` | string | 2-letter region code the video was posted from |
+| `videos[].location` | object/null | Place the video is tagged with: `id`, `name`, `city`, `address`, `lat`, `lng`. `null` when the video has no tagged place or it isn't available |
 | `videos[].play_count` | integer | Number of plays/views |
 | `videos[].likes` | integer | Number of likes |
 | `videos[].comments` | integer | Number of comments |
@@ -118,6 +119,7 @@ print(response.json())
       "domain": "tiktok.com",
       "snippet": "this summer gave us pop songs, glam routines, and a few main character moments",
       "region": "US",
+      "location": {"id": "42203860797713198", "name": "Gitano NYC Mexican Restaurant", "city": "New York City", "address": "89 South St, Pier 17, New York City, NY, 10038, United States", "lat": 40.705243, "lng": -74.00126},
       "play_count": 647770,
       "likes": 4597,
       "comments": 1640,

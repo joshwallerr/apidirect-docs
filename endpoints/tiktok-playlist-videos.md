@@ -37,6 +37,7 @@ Provide exactly one of `url` or `playlist_id`.
 | `videos[].domain` | string | `"tiktok.com"` |
 | `videos[].snippet` | string | Video caption text |
 | `videos[].region` | string | 2-letter region code the video was posted from |
+| `videos[].location` | object/null | Place the video is tagged with: `id`, `name`, `city`, `address`, `lat`, `lng`. `null` when the video has no tagged place or it isn't available |
 | `videos[].play_count` | integer | Number of plays/views |
 | `videos[].likes` | integer | Number of likes |
 | `videos[].comments` | integer | Number of comments |
@@ -107,6 +108,7 @@ print(response.json())
       "domain": "tiktok.com",
       "snippet": "Spring in Patagonia is a time of abundance, and this puma mother has cubs to feed",
       "region": "GB",
+      "location": null,
       "play_count": 31112,
       "likes": 1268,
       "comments": 31,

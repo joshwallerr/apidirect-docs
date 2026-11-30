@@ -52,6 +52,7 @@ GET /v1/threads/user/posts
 | `posts[].carousel_media` | array | Slides for carousel posts (`media_id`, `is_video`, `image_url`, `video_url`, `width`, `height`); empty otherwise |
 | `posts[].link_preview` | object \| null | Link preview for posts sharing a URL (`url`, `display_url`, `title`, `description`, `image_url`, `favicon_url`), or null |
 | `posts[].quoted_post` | object \| null | The embedded quoted/reposted post (same post shape, without `ai_label`), or null |
+| `posts[].location` | object/null | Place the post is tagged with: `id` and `name`. Usually `null` on this endpoint, where the tagged place is rarely available |
 | `posts[].post_id` | string | Threads post ID |
 | `posts[].code` | string | Post shortcode (used in the post URL) |
 | `posts[].ai_label` | object | Threads' AI label. Not included on `quoted_post` |
@@ -120,6 +121,7 @@ print(response.json())
       "carousel_media": [],
       "link_preview": null,
       "quoted_post": null,
+      "location": null,
       "post_id": "3736813887196137223",
       "code": "DPb1G6SEocH",
       "ai_label": {"detection_method": "NONE"}

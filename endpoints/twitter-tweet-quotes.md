@@ -39,7 +39,9 @@ GET /v1/twitter/tweet/quotes
 | `quotes[].views` | integer/null | Number of views |
 | `quotes[].author_followers` | integer | Quoter's follower count |
 | `quotes[].author_verified` | boolean | Whether the quoter is verified |
+| `quotes[].author_location` | string/null | Location on the author's profile, as they wrote it (empty if they set none; `null` when it isn't available) |
 | `quotes[].lang` | string | Tweet language code |
+| `quotes[].location` | object/null | Place the tweet is tagged with: `id`, `name`, `place_type`, `country_code` (ISO 3166-1 alpha-2). `name` can be in the local language. `null` when the tweet has no tagged place or it isn't available |
 | `quotes[].is_reply` | boolean | Whether it is also a reply |
 | `quotes[].is_quote` | boolean | Always `true` for this endpoint |
 | `quotes[].hashtags` | string[] | Hashtags used |
@@ -96,7 +98,9 @@ print(response.json())
       "views": 15000,
       "author_followers": 8000,
       "author_verified": false,
+      "author_location": "Mumbai, India",
       "lang": "en",
+      "location": {"id": "7929cea6bd5b32bd", "name": "Mumbai", "place_type": "city", "country_code": "IN"},
       "is_reply": false,
       "is_quote": true,
       "hashtags": [],

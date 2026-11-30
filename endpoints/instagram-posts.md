@@ -51,7 +51,7 @@ GET /v1/instagram/posts
 | `posts[].carousel_media_count` | integer | Number of items in a carousel post (`0` for single-media posts) |
 | `posts[].is_paid_partnership` | boolean | Whether the post is a paid partnership / branded content |
 | `posts[].ai_label` | object | Instagram's AI label: `label` (text shown on the post, e.g. `"AI content"`, `"Likely made with AI"`, else `null`) and `detection_method` (how Instagram applied it, e.g. `"SELF_DISCLOSURE_FLOW"`, `"C2PA_METADATA"`, `"NONE"`) |
-| `posts[].location` | object/null | Geotag: `name`, `city`, `lat`, `lng` (or `null`) |
+| `posts[].location` | object/null | Geotag: `id` (Instagram's location id), `name`, `city`, `lat`, `lng` (or `null`) |
 | `posts[].tagged_users` | array | Users tagged in the post (`username`, `full_name`, `user_id`) |
 | `posts[].coauthors` | array | Collaborators on the post (`username`, `full_name`, `user_id`, `is_verified`) |
 | `posts[].carousel_media` | array | For carousel/album posts: each slide as `media_id`, `is_video`, `image_url`, `video_url`, `width`, `height` (empty for single-media posts) |

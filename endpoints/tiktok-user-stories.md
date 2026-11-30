@@ -38,6 +38,7 @@ Provide exactly one of `username`, `user_id`, or `url`.
 | `stories[].domain` | string | `"tiktok.com"` |
 | `stories[].snippet` | string | Video caption text |
 | `stories[].region` | string | 2-letter region code the video was posted from |
+| `stories[].location` | object/null | Place the video is tagged with: `id`, `name`, `city`, `address`, `lat`, `lng`. `null` when the video has no tagged place or it isn't available |
 | `stories[].play_count` | integer | Number of plays/views |
 | `stories[].likes` | integer | Number of likes |
 | `stories[].comments` | integer | Number of comments |
@@ -115,6 +116,7 @@ print(response.json())
       "domain": "tiktok.com",
       "snippet": "",
       "region": "US",
+      "location": null,
       "play_count": 55471,
       "likes": 1352,
       "comments": 0,

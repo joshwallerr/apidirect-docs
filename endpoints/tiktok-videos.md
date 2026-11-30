@@ -46,6 +46,8 @@ GET /v1/tiktok/videos
 | `videos[].cover` | string | Video cover/thumbnail URL |
 | `videos[].music_title` | string | Title of the music used |
 | `videos[].music_author` | string | Author of the music used |
+| `videos[].region` | string | 2-letter region code the video was posted from |
+| `videos[].location` | object/null | Place the video is tagged with: `id`, `name`, `city`, `address`, `lat`, `lng`. `null` when the video has no tagged place or it isn't available |
 | `videos[].sentiment` | object/null | Emotion analysis results. Only present when `get_sentiment=true`. Returns `null` if analysis fails. |
 | `videos[].sentiment.emotions` | object | Plutchik emotion scores (0-100) for: `joy`, `trust`, `fear`, `surprise`, `sadness`, `disgust`, `anger`, `anticipation`. |
 | `videos[].sentiment.dominant_emotion` | string | The emotion with the highest score. |
@@ -106,6 +108,8 @@ print(response.json())
       "cover": "https://p16-sign.tiktokcdn.com/...",
       "music_title": "original sound",
       "music_author": "chefmike",
+      "region": "US",
+      "location": {"id": "42203860797713198", "name": "Gitano NYC Mexican Restaurant", "city": "New York City", "address": "89 South St, Pier 17, New York City, NY, 10038, United States", "lat": 40.705243, "lng": -74.00126},
       "sentiment": {
         "emotions": {
           "joy": 40,
