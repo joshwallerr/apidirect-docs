@@ -33,7 +33,7 @@ ak_live_7f3a9b2c1d4e5f6a8b9c0d1e2f3a4b5c
 
 You can create and manage API keys from your [dashboard](https://apidirect.io/dashboard/keys):
 
-- **Create** up to 10 keys per account
+- **Create** up to 64 keys per account
 - **Revoke** a key to immediately disable it (can be re-enabled later)
 - **Delete** a key to permanently remove it
 

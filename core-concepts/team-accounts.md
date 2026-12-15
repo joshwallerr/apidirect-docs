@@ -48,7 +48,7 @@ If you signed up because you were invited, you join the inviting account and no 
 
 ## API Keys and Billing
 
-API keys belong to the account, not to the person who created them. A key keeps working when that person leaves, and every request made with it is billed to the account. The limit of 10 keys applies per account.
+API keys belong to the account, not to the person who created them. A key keeps working when that person leaves, and every request made with it is billed to the account. The limit of 64 keys applies per account.
 
 Playground requests are billed to the account you have selected in the sidebar, whoever runs them.
 

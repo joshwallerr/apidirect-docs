@@ -16,7 +16,7 @@ ak_live_7f3a9b2c1d4e5f6a8b9c0d1e2f3a4b5c
 
 ## Key Limits
 
-Each account can have up to **10 API keys**. All keys share the same account balance, usage limits, and spending limits.
+Each account can have up to **64 API keys**. All keys share the same account balance, usage limits, and spending limits.
 
 ## Revoking a Key
 
