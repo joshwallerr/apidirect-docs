@@ -8,8 +8,21 @@ Get a user's active stories by username or profile URL. Returns each story's med
 GET /v1/instagram/user/stories
 ```
 
-**Price:** $0.006 per request
+**Price:** $0.004 per request
 **Free tier:** 50 requests/month
+
+### Volume pricing
+
+| Requests per month | Price per request |
+|---|---|
+| First 10,000 | $0.004 |
+| 10,001 to 50,000 | $0.0035 |
+| 50,001 to 250,000 | $0.003 |
+| 250,001 to 1,000,000 | $0.0025 |
+| 1,000,001 to 5,000,000 | $0.002 |
+| Over 5,000,000 | $0.001 |
+
+Free requests count toward the first band. Only requests above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
 
 ## Parameters
 

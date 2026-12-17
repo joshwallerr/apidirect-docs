@@ -11,6 +11,17 @@ GET /v1/twitter/tweet
 **Price:** $0.006 per request
 **Free tier:** 50 requests/month
 
+### Volume pricing
+
+| Requests per month | Price per request |
+|---|---|
+| First 50,000 | $0.006 |
+| 50,001 to 250,000 | $0.003 |
+| 250,001 to 1,000,000 | $0.0015 |
+| Over 1,000,000 | $0.001 |
+
+Free requests count toward the first band. Only requests above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
+
 ## Parameters
 
 | Parameter | Required | Description |

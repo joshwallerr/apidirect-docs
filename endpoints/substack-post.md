@@ -8,8 +8,18 @@ Get a Substack post by URL, ID, or publication and slug. Returns the full body a
 GET /v1/substack/post
 ```
 
-**Price:** $0.003 per request
+**Price:** $0.001 per request
 **Free tier:** 50 requests/month
+
+### Volume pricing
+
+| Requests per month | Price per request |
+|---|---|
+| First 200,000 | $0.001 |
+| 200,001 to 1,000,000 | $0.00085 |
+| Over 1,000,000 | $0.0006 |
+
+Free requests count toward the first band. Only requests above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
 
 Provide exactly one of `url`, `post_id`, or `publication` together with `slug`.
 

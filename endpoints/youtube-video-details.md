@@ -8,7 +8,7 @@ Get detailed information about a YouTube video by URL or video ID. Returns title
 GET /v1/youtube/video
 ```
 
-**Price:** $0.005 per request
+**Price:** $0.002 per request
 **Free tier:** 50 requests/month
 
 ## Parameters

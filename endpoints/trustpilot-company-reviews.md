@@ -8,8 +8,20 @@ Get a company's Trustpilot reviews and full profile by website domain. Each page
 GET /v1/trustpilot/company/reviews
 ```
 
-**Price:** $0.005 per page
+**Price:** $0.004 per page
 **Free tier:** 50 requests/month
+
+### Volume pricing
+
+| Pages per month | Price per page |
+|---|---|
+| First 10,000 | $0.004 |
+| 10,001 to 50,000 | $0.003 |
+| 50,001 to 250,000 | $0.002 |
+| 250,001 to 1,000,000 | $0.0015 |
+| Over 1,000,000 | $0.001 |
+
+Each page counts as one request. Free pages count toward the first band. Only pages above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
 
 Each page returns up to 20 reviews.
 

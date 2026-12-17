@@ -11,6 +11,18 @@ GET /v1/substack/posts
 **Price:** $0.003 per request
 **Free tier:** 50 requests/month
 
+### Volume pricing
+
+| Requests per month | Price per request |
+|---|---|
+| First 10,000 | $0.003 |
+| 10,001 to 50,000 | $0.002 |
+| 50,001 to 250,000 | $0.0015 |
+| 250,001 to 1,000,000 | $0.001 |
+| Over 1,000,000 | $0.00085 |
+
+Free requests count toward the first band. Only requests above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
+
 ## Parameters
 
 | Parameter | Required | Description |

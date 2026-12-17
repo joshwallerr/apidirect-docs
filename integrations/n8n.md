@@ -17,7 +17,7 @@ On older self-hosted versions (1.94+) you can install it manually instead: open 
 
 ## Set up credentials
 
-1. Get your API key from the [API Keys](https://apidirect.io/dashboard/keys) page — every account gets [50 free requests per endpoint per month](/docs/pricing), no card required.
+1. Get your API key from the [API Keys](https://apidirect.io/dashboard/keys) page. The [free tier](/docs/pricing#free-tier) includes up to 50 requests per endpoint each month.
 2. In n8n, add the API Direct node to a workflow and choose **Create new credential**.
 3. Paste your key (starts with `ak_live_`) and save.
 
@@ -32,7 +32,7 @@ List operations return one n8n item per result (20 tweets become 20 items), so y
 A few things worth knowing:
 
 - **Pagination** uses `Page` or `Pages` fields rather than cursors. Where the API fetches multiple pages server-side in one call, each page is billed as one request — the field description tells you when that applies. See [Pagination](/docs/pagination).
-- **Pricing** is pay-as-you-go, $0.002–$0.01 per request — each operation's description shows its price. No subscriptions. See [Pricing](/docs/pricing).
+- **Pricing** is per request or page. Calls through n8n count toward the same [monthly pricing bands](/docs/pricing#volume-pricing) as direct API calls.
 - **Search operations** support [boolean search syntax](/docs/boolean-search).
 
 ## Use with AI Agents

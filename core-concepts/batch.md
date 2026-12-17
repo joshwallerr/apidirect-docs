@@ -8,7 +8,7 @@ POST /v1/batch
 
 Any mix of endpoints is allowed. Items run concurrently server-side (up to roughly half your per-endpoint concurrency limit at a time; the rest queue) and each returns its own status and body, in input order.
 
-Batching is free — each item bills under its own endpoint at its normal rate, and consumes that endpoint's free tier, exactly as a direct call. Available over MCP as the `batch_requests` tool.
+There is no extra charge for batching. Each item uses its endpoint’s free allowance and [volume pricing](/docs/pricing#volume-pricing), just like a direct call. Available over MCP as the `batch_requests` tool.
 
 ## Request Body
 

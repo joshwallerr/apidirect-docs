@@ -56,15 +56,15 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | Search Users | $0.006/page | [twitter-users.md](endpoints/twitter-users.md) |
 | User Profile | $0.006/request | [twitter-user.md](endpoints/twitter-user.md) |
 | User Tweets | $0.006/page | [twitter-user-tweets.md](endpoints/twitter-user-tweets.md) |
-| User Followers | $0.006/page | [twitter-user-followers.md](endpoints/twitter-user-followers.md) |
-| User Following | $0.006/page | [twitter-user-following.md](endpoints/twitter-user-following.md) |
-| Verified Followers | $0.006/page | [twitter-user-verified-followers.md](endpoints/twitter-user-verified-followers.md) |
-| User Replies | $0.006/page | [twitter-user-replies.md](endpoints/twitter-user-replies.md) |
+| User Followers | $0.002/page | [twitter-user-followers.md](endpoints/twitter-user-followers.md) |
+| User Following | $0.002/page | [twitter-user-following.md](endpoints/twitter-user-following.md) |
+| Verified Followers | $0.002/page | [twitter-user-verified-followers.md](endpoints/twitter-user-verified-followers.md) |
+| User Replies | $0.003/page | [twitter-user-replies.md](endpoints/twitter-user-replies.md) |
 | Tweet Details | $0.006/request | [twitter-tweet.md](endpoints/twitter-tweet.md) |
-| Tweet Retweets | $0.006/page | [twitter-tweet-retweets.md](endpoints/twitter-tweet-retweets.md) |
+| Tweet Retweets | $0.003/page | [twitter-tweet-retweets.md](endpoints/twitter-tweet-retweets.md) |
 | Tweet Quotes | $0.006/page | [twitter-tweet-quotes.md](endpoints/twitter-tweet-quotes.md) |
 | Tweet Comments | $0.006/page | [twitter-tweet-comments.md](endpoints/twitter-tweet-comments.md) |
-| Trends | $0.006/request | [twitter-trends.md](endpoints/twitter-trends.md) |
+| Trends | $0.003/request | [twitter-trends.md](endpoints/twitter-trends.md) |
 
 ### Facebook
 
@@ -93,26 +93,26 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | Search Posts | $0.003/request | [reddit-posts.md](endpoints/reddit-posts.md) |
 | Search Comments | $0.003/page | [reddit-comments.md](endpoints/reddit-comments.md) |
 | Search Users | $0.003/page | [reddit-users.md](endpoints/reddit-users.md) |
-| Search Subreddits | $0.003/page | [reddit-subreddits.md](endpoints/reddit-subreddits.md) |
-| Post Details | $0.003/request | [reddit-post.md](endpoints/reddit-post.md) |
+| Search Subreddits | $0.001/page | [reddit-subreddits.md](endpoints/reddit-subreddits.md) |
+| Post Details | $0.001/request | [reddit-post.md](endpoints/reddit-post.md) |
 | Post Comments | $0.003/page | [reddit-post-comments.md](endpoints/reddit-post-comments.md) |
-| Post Crossposts | $0.003/request | [reddit-post-crossposts.md](endpoints/reddit-post-crossposts.md) |
-| User Profile | $0.003/request | [reddit-user.md](endpoints/reddit-user.md) |
+| Post Crossposts | $0.001/request | [reddit-post-crossposts.md](endpoints/reddit-post-crossposts.md) |
+| User Profile | $0.001/request | [reddit-user.md](endpoints/reddit-user.md) |
 | User Posts | $0.003/page | [reddit-user-posts.md](endpoints/reddit-user-posts.md) |
 | User Comments | $0.003/page | [reddit-user-comments.md](endpoints/reddit-user-comments.md) |
-| Subreddit Details | $0.003/request | [reddit-subreddit.md](endpoints/reddit-subreddit.md) |
+| Subreddit Details | $0.001/request | [reddit-subreddit.md](endpoints/reddit-subreddit.md) |
 | Subreddit Posts | $0.003/page | [reddit-subreddit-posts.md](endpoints/reddit-subreddit-posts.md) |
-| Subreddit Rules | $0.003/request | [reddit-subreddit-rules.md](endpoints/reddit-subreddit-rules.md) |
-| Trending Posts | $0.003/page | [reddit-trending.md](endpoints/reddit-trending.md) |
+| Subreddit Rules | $0.001/request | [reddit-subreddit-rules.md](endpoints/reddit-subreddit-rules.md) |
+| Trending Posts | $0.002/page | [reddit-trending.md](endpoints/reddit-trending.md) |
 
 ### YouTube
 
 | Endpoint | Price | Docs |
 |----------|-------|------|
 | Search Videos | $0.005/page | [youtube-videos.md](endpoints/youtube-videos.md) |
-| Search Channels | $0.005/page | [youtube-channels.md](endpoints/youtube-channels.md) |
-| Channel Details | $0.005/request | [youtube-channel-details.md](endpoints/youtube-channel-details.md) |
-| Video Details | $0.005/request | [youtube-video-details.md](endpoints/youtube-video-details.md) |
+| Search Channels | $0.003/page | [youtube-channels.md](endpoints/youtube-channels.md) |
+| Channel Details | $0.002/request | [youtube-channel-details.md](endpoints/youtube-channel-details.md) |
+| Video Details | $0.002/request | [youtube-video-details.md](endpoints/youtube-video-details.md) |
 | Video Comments | $0.005/page | [youtube-comments.md](endpoints/youtube-comments.md) |
 
 ### Instagram
@@ -124,30 +124,30 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | User Profile | $0.006/request | [instagram-user.md](endpoints/instagram-user.md) |
 | User Posts | $0.006/page | [instagram-user-posts.md](endpoints/instagram-user-posts.md) |
 | Post Details | $0.006/request | [instagram-post.md](endpoints/instagram-post.md) |
-| User Followers | $0.006/page | [instagram-user-followers.md](endpoints/instagram-user-followers.md) |
-| User Following | $0.006/page | [instagram-user-following.md](endpoints/instagram-user-following.md) |
-| User Stories | $0.006/request | [instagram-user-stories.md](endpoints/instagram-user-stories.md) |
-| User Highlights | $0.006/request | [instagram-user-highlights.md](endpoints/instagram-user-highlights.md) |
-| Highlight Stories | $0.006/request | [instagram-highlight-stories.md](endpoints/instagram-highlight-stories.md) |
+| User Followers | $0.004/page | [instagram-user-followers.md](endpoints/instagram-user-followers.md) |
+| User Following | $0.004/page | [instagram-user-following.md](endpoints/instagram-user-following.md) |
+| User Stories | $0.004/request | [instagram-user-stories.md](endpoints/instagram-user-stories.md) |
+| User Highlights | $0.004/request | [instagram-user-highlights.md](endpoints/instagram-user-highlights.md) |
+| Highlight Stories | $0.004/request | [instagram-highlight-stories.md](endpoints/instagram-highlight-stories.md) |
 | Post Comments | $0.006/page | [instagram-post-comments.md](endpoints/instagram-post-comments.md) |
-| Comment Replies | $0.006/page | [instagram-comment-replies.md](endpoints/instagram-comment-replies.md) |
-| Post Likes | $0.006/request | [instagram-post-likes.md](endpoints/instagram-post-likes.md) |
+| Comment Replies | $0.004/page | [instagram-comment-replies.md](endpoints/instagram-comment-replies.md) |
+| Post Likes | $0.004/request | [instagram-post-likes.md](endpoints/instagram-post-likes.md) |
 | Hashtag Posts | $0.006/page | [instagram-hashtag-posts.md](endpoints/instagram-hashtag-posts.md) |
 
 ### Threads
 
 | Endpoint | Price | Docs |
 |----------|-------|------|
-| Search Posts | $0.006/page | [threads-posts.md](endpoints/threads-posts.md) |
-| Search Users | $0.006/request | [threads-users.md](endpoints/threads-users.md) |
-| User Profile | $0.006/request | [threads-user.md](endpoints/threads-user.md) |
-| User Posts | $0.006/page | [threads-user-posts.md](endpoints/threads-user-posts.md) |
+| Search Posts | $0.005/page | [threads-posts.md](endpoints/threads-posts.md) |
+| Search Users | $0.005/request | [threads-users.md](endpoints/threads-users.md) |
+| User Profile | $0.005/request | [threads-user.md](endpoints/threads-user.md) |
+| User Posts | $0.005/page | [threads-user-posts.md](endpoints/threads-user-posts.md) |
 
 ### Truth Social
 
 | Endpoint | Price | Docs |
 |----------|-------|------|
-| User Posts | $0.006/page | [truthsocial-user-posts.md](endpoints/truthsocial-user-posts.md) |
+| User Posts | $0.004/page | [truthsocial-user-posts.md](endpoints/truthsocial-user-posts.md) |
 
 ### Bluesky
 
@@ -174,20 +174,20 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | Search Users | $0.003/request | [substack-users.md](endpoints/substack-users.md) |
 | Search Publications | $0.003/request | [substack-publications.md](endpoints/substack-publications.md) |
 | Search Notes | $0.003/page | [substack-notes.md](endpoints/substack-notes.md) |
-| User Profile | $0.003/request | [substack-user.md](endpoints/substack-user.md) |
-| User Posts | $0.003/page | [substack-user-posts.md](endpoints/substack-user-posts.md) |
-| User Activity | $0.003/page | [substack-user-activity.md](endpoints/substack-user-activity.md) |
-| Publication Details | $0.003/request | [substack-publication.md](endpoints/substack-publication.md) |
-| Publication Posts | $0.003/page | [substack-publication-posts.md](endpoints/substack-publication-posts.md) |
-| Publication Recommendations | $0.003/request | [substack-publication-recommendations.md](endpoints/substack-publication-recommendations.md) |
-| Post Details | $0.003/request | [substack-post.md](endpoints/substack-post.md) |
-| Post Comments | $0.003/request | [substack-post-comments.md](endpoints/substack-post-comments.md) |
-| Post Likes | $0.003/request | [substack-post-likes.md](endpoints/substack-post-likes.md) |
-| Note Details | $0.003/request | [substack-note.md](endpoints/substack-note.md) |
+| User Profile | $0.001/request | [substack-user.md](endpoints/substack-user.md) |
+| User Posts | $0.001/page | [substack-user-posts.md](endpoints/substack-user-posts.md) |
+| User Activity | $0.001/page | [substack-user-activity.md](endpoints/substack-user-activity.md) |
+| Publication Details | $0.001/request | [substack-publication.md](endpoints/substack-publication.md) |
+| Publication Posts | $0.001/page | [substack-publication-posts.md](endpoints/substack-publication-posts.md) |
+| Publication Recommendations | $0.001/request | [substack-publication-recommendations.md](endpoints/substack-publication-recommendations.md) |
+| Post Details | $0.001/request | [substack-post.md](endpoints/substack-post.md) |
+| Post Comments | $0.001/request | [substack-post-comments.md](endpoints/substack-post-comments.md) |
+| Post Likes | $0.001/request | [substack-post-likes.md](endpoints/substack-post-likes.md) |
+| Note Details | $0.001/request | [substack-note.md](endpoints/substack-note.md) |
 | Category IDs | Reference — free | [substack-category-ids.md](endpoints/substack-category-ids.md) |
 | Category Publications | $0.003/request | [substack-category-publications.md](endpoints/substack-category-publications.md) |
-| Category Feed | $0.003/page | [substack-category-feed.md](endpoints/substack-category-feed.md) |
-| Trending Posts | $0.003/request | [substack-trending.md](endpoints/substack-trending.md) |
+| Category Feed | $0.001/page | [substack-category-feed.md](endpoints/substack-category-feed.md) |
+| Trending Posts | $0.001/request | [substack-trending.md](endpoints/substack-trending.md) |
 
 ### TikTok
 
@@ -195,46 +195,46 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 |----------|-------|------|
 | Search Videos | $0.006/page | [tiktok-videos.md](endpoints/tiktok-videos.md) |
 | Search Users | $0.006/page | [tiktok-users.md](endpoints/tiktok-users.md) |
-| User Profile | $0.006/request | [tiktok-user.md](endpoints/tiktok-user.md) |
+| User Profile | $0.003/request | [tiktok-user.md](endpoints/tiktok-user.md) |
 | Video Details | $0.006/request | [tiktok-video.md](endpoints/tiktok-video.md) |
-| User Videos | $0.006/page | [tiktok-user-videos.md](endpoints/tiktok-user-videos.md) |
-| User Likes | $0.006/page | [tiktok-user-likes.md](endpoints/tiktok-user-likes.md) |
-| User Stories | $0.006/page | [tiktok-user-stories.md](endpoints/tiktok-user-stories.md) |
-| User Followers | $0.006/page | [tiktok-user-followers.md](endpoints/tiktok-user-followers.md) |
-| User Following | $0.006/page | [tiktok-user-following.md](endpoints/tiktok-user-following.md) |
+| User Videos | $0.003/page | [tiktok-user-videos.md](endpoints/tiktok-user-videos.md) |
+| User Likes | $0.003/page | [tiktok-user-likes.md](endpoints/tiktok-user-likes.md) |
+| User Stories | $0.003/page | [tiktok-user-stories.md](endpoints/tiktok-user-stories.md) |
+| User Followers | $0.003/page | [tiktok-user-followers.md](endpoints/tiktok-user-followers.md) |
+| User Following | $0.003/page | [tiktok-user-following.md](endpoints/tiktok-user-following.md) |
 | Video Comments | $0.006/page | [tiktok-video-comments.md](endpoints/tiktok-video-comments.md) |
-| Comment Replies | $0.006/page | [tiktok-comment-replies.md](endpoints/tiktok-comment-replies.md) |
-| Search Hashtags | $0.006/page | [tiktok-hashtags.md](endpoints/tiktok-hashtags.md) |
-| Hashtag Details | $0.006/request | [tiktok-hashtag.md](endpoints/tiktok-hashtag.md) |
-| Hashtag Videos | $0.006/page | [tiktok-hashtag-videos.md](endpoints/tiktok-hashtag-videos.md) |
-| Music Details | $0.006/request | [tiktok-music.md](endpoints/tiktok-music.md) |
-| Music Videos | $0.006/page | [tiktok-music-videos.md](endpoints/tiktok-music-videos.md) |
-| Playlist Details | $0.006/request | [tiktok-playlist.md](endpoints/tiktok-playlist.md) |
-| Playlist Videos | $0.006/page | [tiktok-playlist-videos.md](endpoints/tiktok-playlist-videos.md) |
+| Comment Replies | $0.003/page | [tiktok-comment-replies.md](endpoints/tiktok-comment-replies.md) |
+| Search Hashtags | $0.003/page | [tiktok-hashtags.md](endpoints/tiktok-hashtags.md) |
+| Hashtag Details | $0.003/request | [tiktok-hashtag.md](endpoints/tiktok-hashtag.md) |
+| Hashtag Videos | $0.003/page | [tiktok-hashtag-videos.md](endpoints/tiktok-hashtag-videos.md) |
+| Music Details | $0.003/request | [tiktok-music.md](endpoints/tiktok-music.md) |
+| Music Videos | $0.003/page | [tiktok-music-videos.md](endpoints/tiktok-music-videos.md) |
+| Playlist Details | $0.003/request | [tiktok-playlist.md](endpoints/tiktok-playlist.md) |
+| Playlist Videos | $0.003/page | [tiktok-playlist-videos.md](endpoints/tiktok-playlist-videos.md) |
 
 ### Amazon
 
 | Endpoint | Price | Docs |
 |----------|-------|------|
 | Product Search | $0.005/request | [amazon-products.md](endpoints/amazon-products.md) |
-| Product Details | $0.005/request | [amazon-product-details.md](endpoints/amazon-product-details.md) |
+| Product Details | $0.003/request | [amazon-product-details.md](endpoints/amazon-product-details.md) |
 | Seller Profile | $0.005/request | [amazon-seller-profile.md](endpoints/amazon-seller-profile.md) |
 | Seller Reviews | $0.005/request | [amazon-seller-reviews.md](endpoints/amazon-seller-reviews.md) |
 | Seller Products | $0.005/request | [amazon-seller-products.md](endpoints/amazon-seller-products.md) |
-| Best Sellers | $0.005/request | [amazon-best-sellers.md](endpoints/amazon-best-sellers.md) |
+| Best Sellers | $0.003/request | [amazon-best-sellers.md](endpoints/amazon-best-sellers.md) |
 | Category IDs | Reference — free | [amazon-categories.md](endpoints/amazon-categories.md) |
 
 ### Trustpilot
 
 | Endpoint | Price | Docs |
 |----------|-------|------|
-| Company Reviews | $0.005/page | [trustpilot-company-reviews.md](endpoints/trustpilot-company-reviews.md) |
-| Company Search | $0.005/request | [trustpilot-companies.md](endpoints/trustpilot-companies.md) |
-| Category Companies | $0.005/request | [trustpilot-category-companies.md](endpoints/trustpilot-category-companies.md) |
-| Category Newest | $0.005/request | [trustpilot-category-newest.md](endpoints/trustpilot-category-newest.md) |
-| Category Details | $0.005/request | [trustpilot-category.md](endpoints/trustpilot-category.md) |
-| Category Search | $0.005/request | [trustpilot-categories.md](endpoints/trustpilot-categories.md) |
-| User Profile | $0.005/request | [trustpilot-user.md](endpoints/trustpilot-user.md) |
+| Company Reviews | $0.004/page | [trustpilot-company-reviews.md](endpoints/trustpilot-company-reviews.md) |
+| Company Search | $0.004/request | [trustpilot-companies.md](endpoints/trustpilot-companies.md) |
+| Category Companies | $0.004/request | [trustpilot-category-companies.md](endpoints/trustpilot-category-companies.md) |
+| Category Newest | $0.004/request | [trustpilot-category-newest.md](endpoints/trustpilot-category-newest.md) |
+| Category Details | $0.004/request | [trustpilot-category.md](endpoints/trustpilot-category.md) |
+| Category Search | $0.004/request | [trustpilot-categories.md](endpoints/trustpilot-categories.md) |
+| User Profile | $0.004/request | [trustpilot-user.md](endpoints/trustpilot-user.md) |
 | Category IDs | Reference — free | [trustpilot-category-ids.md](endpoints/trustpilot-category-ids.md) |
 
 ### Google, Web & Places
@@ -264,7 +264,7 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 
 ## Account
 
-- [Pricing](account/pricing.md) — API Direct uses a pay-per-request pricing model.
+- [Pricing](account/pricing.md) — Pay per request or page in USD.
 - [Spending Limits](account/spending-limits.md) — Spending limits let you cap your API costs on a daily and monthly basis.
 - [API Keys](account/api-keys.md) — API keys are used to authenticate your requests.
 

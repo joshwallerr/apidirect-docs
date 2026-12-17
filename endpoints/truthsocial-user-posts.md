@@ -8,7 +8,7 @@ Get a user's recent posts (their feed) by username. Returns post text, engagemen
 GET /v1/truthsocial/user/posts
 ```
 
-**Price:** $0.006 per page
+**Price:** $0.004 per page
 **Free tier:** 50 requests/month
 
 ## Parameters

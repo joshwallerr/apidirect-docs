@@ -11,6 +11,16 @@ GET /v1/facebook/post/comments
 **Price:** $0.008 per page
 **Free tier:** 50 requests/month
 
+### Volume pricing
+
+| Pages per month | Price per page |
+|---|---|
+| First 250,000 | $0.008 |
+| 250,001 to 1,000,000 | $0.006 |
+| Over 1,000,000 | $0.005 |
+
+Each page counts as one request. Free pages count toward the first band. Only pages above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
+
 ## Parameters
 
 | Parameter | Required | Description |
@@ -106,5 +116,5 @@ print(response.json())
 ## Notes
 
 - Returns top-level comments only; each comment's `replies_count` shows how many replies it has.
-- Each page returns up to ~10 comments. Billing is per page requested.
+- Each page returns about 10 comments. [Billing](/docs/pagination#billing-note) counts the pages fetched, including empty pages.
 - A nonexistent or unavailable post returns an empty `comments` array, as does a post with no comments.

@@ -6,7 +6,7 @@ API Direct endpoints support pagination to retrieve multiple pages of results. T
 
 Some endpoints use a `page` parameter where you request one page at a time. Each request returns a single page of results.
 
-**Endpoints using `page`:** LinkedIn Posts, Reddit Posts, Forum Posts, Amazon, Trustpilot Company Search, Category Companies and User Profile, Substack Search Posts, Search Users, Search Publications, Publication Posts and Category Publications
+**Endpoints using `page`:** LinkedIn Posts, Reddit Posts, Forum Posts, Amazon, Trustpilot Company Search, Category Companies and User Profile, Substack Search Posts, Search Users, Search Publications and Category Publications
 
 ```bash
 # Get page 1
@@ -32,7 +32,7 @@ The response includes the current `page` number:
 
 Other endpoints use a `pages` parameter that fetches multiple pages in a single API call. This is useful for retrieving larger result sets without making multiple requests.
 
-**Endpoints using `pages`:** Twitter Posts, Facebook (all paginated endpoints), Reddit (Search Comments, Search Users, Search Subreddits, Post Comments, User Posts, User Comments, Subreddit Posts, Trending Posts), YouTube Videos, Instagram (posts, user posts, followers, following, post comments, comment replies, hashtag posts), TikTok Videos, Web Search, Places, Trustpilot Company Reviews, Bluesky (all paginated endpoints), Substack User Posts, User Activity, Notes and Category Feed
+Check the endpoint’s parameters for its page limit and [how many pages count toward usage](#billing-note).
 
 ```bash
 # Fetch 3 pages of results in one call
@@ -80,7 +80,7 @@ The response includes the number of `pages` fetched:
 | Substack Search Posts | `page` | 101 |
 | Substack Search Users | `page` | 4 |
 | Substack Search Publications | `page` | 4 |
-| Substack Publication Posts | `page` | No fixed last page; the archive ends with an empty page |
+| Substack Publication Posts | `pages` | 100 |
 | Substack Category Publications | `page` | 21 |
 | Substack User Posts | `pages` | 60 |
 | Substack User Activity | `pages` | 250 |
@@ -122,7 +122,17 @@ The response includes the requested `limit` and actual `count`:
 
 ## Billing Note
 
-For endpoints using the `pages` parameter, you are billed per page fetched. For example, requesting `pages=3` on the Twitter endpoint costs 3x the per-page price.
+Each billable page counts as one request toward the endpoint’s monthly free allowance and [volume pricing](/docs/pricing#volume-pricing). If you are one page away from a lower rate and use three pages, the first uses your current rate and the next two use the lower rate.
+
+If results run out early, the following endpoints count **pages fetched**, with a minimum of one per successful call. A fetched page can be empty. Any charge is reduced in proportion to the unused pages.
+
+- All per-page endpoints on Bluesky, Facebook, Substack and Threads
+- Twitter [Search Posts](/docs/twitter-posts) and [Search Users](/docs/twitter-users)
+- Instagram [User Followers](/docs/instagram-user-followers) and [User Following](/docs/instagram-user-following)
+- All per-page Reddit endpoints except [Search Comments](/docs/reddit-comments)
+- All per-page TikTok endpoints except [Search Videos](/docs/tiktok-videos) and [Search Users](/docs/tiktok-users)
+
+Other per-page endpoints count **pages requested**. For example, `pages=3` on [Web Search](/docs/web-search) counts as three requests even if fewer results are available.
 
 The News Articles endpoint is billed as a single request regardless of the `limit` value.
 

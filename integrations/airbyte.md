@@ -18,6 +18,6 @@ Load API Direct data into your warehouse with our [Airbyte](https://airbyte.com)
 
 ## Good to know
 
-- **Cost:** each stream bills one request per search term (or listed item) per page, per sync, at the endpoint's normal [price](/docs/pricing). Enable only the streams you need.
+- **Cost** depends on the search terms or items, pages and sync frequency. Each stream uses the same free allowance and [volume pricing](/docs/pricing#volume-pricing) as direct API calls. Enable only the streams you need.
 - **Incremental sync:** streams with a publication date only sync records published since the last sync.
 - **Errors:** an invalid key or empty balance fails the sync with a clear message; an account or post that doesn't exist is skipped.

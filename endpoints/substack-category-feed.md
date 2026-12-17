@@ -8,8 +8,18 @@ Get a Substack category's feed: the posts and notes Substack shows for the topic
 GET /v1/substack/category/feed
 ```
 
-**Price:** $0.003 per page
+**Price:** $0.001 per page
 **Free tier:** 50 requests/month
+
+### Volume pricing
+
+| Pages per month | Price per page |
+|---|---|
+| First 200,000 | $0.001 |
+| 200,001 to 1,000,000 | $0.00085 |
+| Over 1,000,000 | $0.0006 |
+
+Each page counts as one request. Free pages count toward the first band. Only pages above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
 
 ## Parameters
 

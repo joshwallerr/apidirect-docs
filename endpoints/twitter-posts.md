@@ -11,6 +11,17 @@ GET /v1/twitter/posts
 **Price:** $0.006 per page
 **Free tier:** 50 requests/month
 
+### Volume pricing
+
+| Pages per month | Price per page |
+|---|---|
+| First 500,000 | $0.006 |
+| 500,001 to 1,000,000 | $0.003 |
+| 1,000,001 to 5,000,000 | $0.0015 |
+| Over 5,000,000 | $0.00085 |
+
+Each page counts as one request. Free pages count toward the first band. Only pages above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
+
 ## Parameters
 
 | Parameter | Required | Description |

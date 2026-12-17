@@ -11,6 +11,18 @@ GET /v1/facebook/page/reels
 **Price:** $0.008 per page
 **Free tier:** 50 requests/month
 
+### Volume pricing
+
+| Pages per month | Price per page |
+|---|---|
+| First 10,000 | $0.008 |
+| 10,001 to 50,000 | $0.0075 |
+| 50,001 to 250,000 | $0.007 |
+| 250,001 to 1,000,000 | $0.006 |
+| Over 1,000,000 | $0.005 |
+
+Each page counts as one request. Free pages count toward the first band. Only pages above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
+
 ## Parameters
 
 | Parameter | Required | Description |

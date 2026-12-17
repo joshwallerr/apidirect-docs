@@ -16,11 +16,11 @@ Activepieces Cloud only ships pieces from the main Activepieces repository, whic
 
 ## Set up a connection
 
-1. Get your API key from the [API Keys](https://apidirect.io/dashboard/keys) page — every account gets [50 free requests per endpoint per month](/docs/pricing), no card required.
+1. Get your API key from the [API Keys](https://apidirect.io/dashboard/keys) page. The [free tier](/docs/pricing#free-tier) includes up to 50 requests per endpoint each month.
 2. In a flow, add an **API Direct** step, pick an action, and click **Create connection**.
 3. Paste your key (starts with `ak_live_`) and save.
 
-Activepieces checks the key against our cheapest endpoint (`/v1/time`, $0.001) before saving the connection.
+Activepieces checks the key against `/v1/time` ($0.001 per request after the free tier) before saving the connection.
 
 ## Usage
 
@@ -31,7 +31,7 @@ Each action returns the API response exactly as documented on its endpoint page,
 A few things worth knowing:
 
 - **Pagination** uses `Page` or `Pages` fields rather than cursors. Where the API fetches multiple pages server-side in one call, each page is billed as one request — the field description tells you when that applies. See [Pagination](/docs/pagination).
-- **Pricing** is pay-as-you-go, $0.003–$0.01 per request — each action's description shows its price. No subscriptions. See [Pricing](/docs/pricing).
+- **Pricing** is per request or page. Calls through Activepieces count toward the same [monthly pricing bands](/docs/pricing#volume-pricing) as direct API calls.
 - **Search actions** support [boolean search syntax](/docs/boolean-search).
 - **Custom API Call** covers endpoints or parameters the piece does not expose yet: it sends your API key automatically to any path under `https://apidirect.io/v1`.
 

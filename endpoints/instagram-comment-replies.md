@@ -8,8 +8,21 @@ Get the replies to an Instagram comment by post URL or shortcode and comment ID.
 GET /v1/instagram/comment/replies
 ```
 
-**Price:** $0.006 per page
+**Price:** $0.004 per page
 **Free tier:** 50 requests/month
+
+### Volume pricing
+
+| Pages per month | Price per page |
+|---|---|
+| First 10,000 | $0.004 |
+| 10,001 to 50,000 | $0.0035 |
+| 50,001 to 250,000 | $0.003 |
+| 250,001 to 1,000,000 | $0.0025 |
+| 1,000,001 to 5,000,000 | $0.002 |
+| Over 5,000,000 | $0.001 |
+
+Each page counts as one request. Free pages count toward the first band. Only pages above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
 
 ## Parameters
 

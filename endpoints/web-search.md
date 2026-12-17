@@ -11,6 +11,17 @@ GET /v1/web/search
 **Price:** $0.004 per page (+$0.002 flat per request when `include_ai_overview=true`)
 **Free tier:** 50 requests/month
 
+### Volume pricing
+
+| Pages per month | Price per page |
+|---|---|
+| First 50,000 | $0.004 |
+| 50,001 to 250,000 | $0.003 |
+| 250,001 to 1,000,000 | $0.002 |
+| Over 1,000,000 | $0.0015 |
+
+Each page counts as one request. Free pages count toward the first band. Only pages above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
+
 A "page" is 10 results. Each page you request consumes one billable request, so `pages=3` is billed as 3 requests.
 
 ## Parameters
@@ -122,5 +133,5 @@ print(response.json())
 ## Notes
 
 - `pages` is a count, not a page number. `pages=3` returns the first 30 results merged into a single `results` array.
-- AI Overviews are only returned when Google generates one for the query. Even with `include_ai_overview=true`, expect `ai_overview` to be `null` for some queries. The $0.002 surcharge applies whenever the flag is set.
+- With `include_ai_overview=true`, the [add-on](/docs/pricing#web-search-ai-overview) applies even when Google returns no overview and `ai_overview` is `null`.
 - Use the `location` parameter to simulate searches from a specific city. Common formats include `City,State,Country` (e.g., `New York,New York,United States`).

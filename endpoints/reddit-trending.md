@@ -8,8 +8,18 @@ Get the posts trending across Reddit (r/popular, or r/all), worldwide or in one 
 GET /v1/reddit/trending
 ```
 
-**Price:** $0.003 per page
+**Price:** $0.002 per page
 **Free tier:** 50 requests/month
+
+### Volume pricing
+
+| Pages per month | Price per page |
+|---|---|
+| First 250,000 | $0.002 |
+| 250,001 to 1,000,000 | $0.0015 |
+| Over 1,000,000 | $0.001 |
+
+Each page counts as one request. Free pages count toward the first band. Only pages above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
 
 ## Parameters
 

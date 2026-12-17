@@ -8,7 +8,7 @@ Get detailed information about a YouTube channel by channel ID, URL, or name/han
 GET /v1/youtube/channel
 ```
 
-**Price:** $0.005 per request
+**Price:** $0.002 per request
 **Free tier:** 50 requests/month
 
 ## Parameters

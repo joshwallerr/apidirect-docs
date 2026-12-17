@@ -8,8 +8,18 @@ Search YouTube channels by keyword. Returns channel name, description, subscribe
 GET /v1/youtube/channels
 ```
 
-**Price:** $0.005 per page
+**Price:** $0.003 per page
 **Free tier:** 50 requests/month
+
+### Volume pricing
+
+| Pages per month | Price per page |
+|---|---|
+| First 200,000 | $0.003 |
+| 200,001 to 1,000,000 | $0.002 |
+| Over 1,000,000 | $0.0015 |
+
+Each page counts as one request. Free pages count toward the first band. Only pages above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
 
 ## Parameters
 

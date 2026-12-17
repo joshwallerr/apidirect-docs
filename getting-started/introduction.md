@@ -30,9 +30,9 @@ https://apidirect.io
 
 **Unified response format** - Every endpoint returns the same core fields: `title`, `url`, `date`, `author`, `source`, `domain`, and `snippet`. This makes it easy to work with data from multiple platforms without writing platform-specific parsing logic.
 
-**Pay per request** - No monthly subscriptions or commitments. You only pay for successful API calls, with prices starting at $0.002 per request.
+**Pay as you go** - Each endpoint charges per request or page. Most offer automatic [volume pricing](/docs/pricing#volume-pricing). There are no monthly subscriptions or commitments.
 
-**Free tier** - Every account gets 50 free requests per endpoint per month. No credit card required to get started.
+**Free tier** - Most endpoints include 50 free requests each month. Places Search, Place Reviews and Place Photos include 20 each. No card is required to start.
 
 **Real-time data** - Results are fetched in real-time when you make a request. Access posts from the last few seconds to several years ago.
 

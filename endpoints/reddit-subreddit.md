@@ -8,8 +8,18 @@ Get a subreddit's details by name or URL. Returns member count, weekly visitors 
 GET /v1/reddit/subreddit
 ```
 
-**Price:** $0.003 per request
+**Price:** $0.001 per request
 **Free tier:** 50 requests/month
+
+### Volume pricing
+
+| Requests per month | Price per request |
+|---|---|
+| First 250,000 | $0.001 |
+| 250,001 to 1,000,000 | $0.00085 |
+| Over 1,000,000 | $0.0006 |
+
+Free requests count toward the first band. Only requests above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
 
 ## Parameters
 

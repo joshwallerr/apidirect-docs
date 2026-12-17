@@ -9,12 +9,24 @@ GET /v1/web/ai-mode
 POST /v1/web/ai-mode
 ```
 
-Both methods accept the same parameters. `GET` takes them as query parameters; `POST` takes them as a JSON body. Use `POST` for long prompts that don't fit comfortably in a URL.
-
 **Price:** $0.005 per request
 **Free tier:** 50 requests/month
 
+### Volume pricing
+
+| Requests per month | Price per request |
+|---|---|
+| First 10,000 | $0.005 |
+| 10,001 to 50,000 | $0.004 |
+| 50,001 to 250,000 | $0.0035 |
+| 250,001 to 1,000,000 | $0.003 |
+| Over 1,000,000 | $0.002 |
+
+Free requests count toward the first band. Only requests above each threshold get the lower rate. Counts reset on the 1st of each month (UTC). [How it works](/docs/pricing#volume-pricing).
+
 ## Parameters
+
+Both methods accept the same parameters. Send them in the query string for `GET` or as a JSON body for `POST`. Use `POST` for long prompts that don't fit comfortably in a URL.
 
 | Parameter | Required | Description |
 |-----------|----------|-------------|
@@ -139,4 +151,4 @@ followup = requests.get(
 - `reply_parts` is an ordered array of typed blocks. Walk it in order and render each block based on its `type` field. This matches the structure used by the AI Overview inside `/v1/web/search`.
 - Image blocks may include base64 placeholder URLs (`data:image/...`) alongside real CDN URLs — filter as needed.
 - `session_token` is opaque — treat it as a string and pass it back unchanged to continue the conversation.
-- Each follow-up call is billed as a fresh $0.005 request.
+- Each follow-up counts as a new request at your [current rate](#volume-pricing) for this endpoint.

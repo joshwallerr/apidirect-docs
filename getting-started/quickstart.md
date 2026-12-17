@@ -4,7 +4,7 @@ Get up and running with API Direct in three steps.
 
 ## Step 1: Create an Account
 
-Sign up at [apidirect.io/signup](https://apidirect.io/signup). No credit card required — you get 50 free requests per endpoint every month.
+Sign up at [apidirect.io/signup](https://apidirect.io/signup). The [free tier](/docs/pricing#free-tier) includes up to 50 requests per endpoint each month. No card is required.
 
 ## Step 2: Create an API Key
 
