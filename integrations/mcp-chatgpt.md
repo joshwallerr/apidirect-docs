@@ -8,7 +8,7 @@ Use API Direct as an MCP server in ChatGPT to search social media and news from 
 2. Under **Advanced settings**, toggle **Developer Mode** on
 3. Click **Create** and fill in:
    - **Name:** API Direct
-   - **Description:** Search social media and news across LinkedIn, Twitter, Reddit, YouTube, Instagram, TikTok, Facebook, forums, and news articles.
+   - **Description:** Search social media, reviews, app stores, jobs, company data and news across LinkedIn, Twitter, Reddit, YouTube, Instagram, TikTok, Facebook, Pinterest, Yelp, G2, Crunchbase and more.
    - **Server URL:** the URL below, with your API key from the [API Keys](https://apidirect.io/dashboard/keys) page:
 
 ```
@@ -29,7 +29,7 @@ ChatGPT will automatically use the API Direct tools and display the results.
 
 ## Available Tools
 
-All API Direct endpoints are available as MCP tools. This includes search across LinkedIn, Twitter/X, Facebook, Reddit, YouTube, Instagram, TikTok, forums, and news — as well as platform-specific tools for Twitter user profiles, Facebook pages/groups, and more. See the [endpoint documentation](/docs/linkedin-posts) for the full list.
+All API Direct endpoints are available as MCP tools. This includes search across LinkedIn, Twitter/X, Facebook, Reddit, YouTube, Instagram, TikTok, Pinterest, Snapchat, Telegram, Quora, Twitch, Medium, forums, and news — as well as tools for reviews (Trustpilot, Yelp, G2, Capterra, Glassdoor, Indeed), app stores (Google Play, App Store), company data (Crunchbase, Product Hunt), Twitter user profiles, Facebook pages/groups, and more. See the [endpoint documentation](/docs/linkedin-posts) for the full list.
 
 ## Troubleshooting
 

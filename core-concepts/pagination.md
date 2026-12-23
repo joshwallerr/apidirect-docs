@@ -6,7 +6,7 @@ API Direct endpoints support pagination to retrieve multiple pages of results. T
 
 Some endpoints use a `page` parameter where you request one page at a time. Each request returns a single page of results.
 
-**Endpoints using `page`:** LinkedIn Posts, Reddit Posts, Forum Posts, Amazon, Trustpilot Company Search, Category Companies and User Profile, Substack Search Posts, Search Users, Search Publications and Category Publications
+**Endpoints using `page`:** LinkedIn Posts, Reddit Posts, Forum Posts, Amazon, Trustpilot Company Search, Category Companies and User Profile, Substack Search Posts, Search Users, Search Publications and Category Publications, G2 Product Search, Category Products, Seller Search and Seller Details, Crunchbase News, App Store New Apps and Sitemap, Capterra Category Products and Sitemap, Product Hunt Posts, Product Search, User Search, User Profile, Topics, Topic Posts, Categories, Category Products, Collections and Discussions
 
 ```bash
 # Get page 1
@@ -97,6 +97,28 @@ The response includes the number of `pages` fetched:
 | Web Search | `pages` | 10 |
 | Trustpilot Company Reviews | `pages` | 10 |
 | Trustpilot Company Search, Category Companies, User Profile | `page` | 500 |
+| G2 Product Search | `page` | 500 |
+| G2 Product Reviews | `pages` | 10 |
+| G2 Product Integrations | `pages` | 20 |
+| Pinterest (all paginated endpoints) | `pages` | 20 |
+| Telegram Channel Posts and Post Comments | `pages` | 20 |
+| Telegram Channel Search | `pages` | 2 |
+| Quora Question Answers, Question Followers, Question Comments, Answer Upvoters, Answer Comments, Comment Replies, Post Comments, User Followers, User Following, User Spaces, User Topics and Space People | `pages` | 20 |
+| Quora User Answers, User Questions, User Posts, Topic Answers and Space Posts | `pages` | 2 |
+| Yelp Area Search | `pages` | 40 |
+| Yelp Business Reviews | `pages` | 10 |
+| Glassdoor Company Jobs | `pages` | 20 |
+| Glassdoor Company Interviews and Company Salaries | `pages` | 10 |
+| Indeed Job Search | `pages` | 40 |
+| Indeed Company Reviews | `pages` | 10 |
+| Crunchbase Company Search, Investor Search, People Search, Funding Round Search, Acquisition Search, IPO Search, Event Search, Hub Search, School Search, Company Lists, Person Lists, Funding Round Investors and Event Lists | `pages` | 100 |
+| Google Play (all paginated endpoints) | `pages` | 20 |
+| App Store App Reviews | `pages` | 10 |
+| Capterra Product Reviews | `pages` | 20 |
+| Facebook Ad Library Search and Ad Variations | `pages` | 20 |
+| Product Hunt Posts | `page` | 10 |
+| Product Hunt Product Reviews | `pages` | 20 |
+| Medium (all paginated endpoints) | `pages` | 20 |
 
 ## Pattern 3: `limit` Parameter
 
@@ -131,6 +153,7 @@ If results run out early, the following endpoints count **pages fetched**, with 
 - Instagram [User Followers](/docs/instagram-user-followers) and [User Following](/docs/instagram-user-following)
 - All per-page Reddit endpoints except [Search Comments](/docs/reddit-comments)
 - All per-page TikTok endpoints except [Search Videos](/docs/tiktok-videos) and [Search Users](/docs/tiktok-users)
+- All per-page endpoints on G2, Pinterest, Snapchat, Telegram, Quora, Twitch, Yelp, Glassdoor, Indeed, Crunchbase, Google Play, App Store, Capterra, Product Hunt and Medium
 
 Other per-page endpoints count **pages requested**. For example, `pages=3` on [Web Search](/docs/web-search) counts as three requests even if fewer results are available.
 

@@ -69,6 +69,11 @@ Select a discounted price to see the volume bands for that endpoint.
 | Search Videos | Page | $0.008 | [$0.005](/docs/facebook-search-videos#volume-pricing) |
 | Search Events | Page | $0.008 | [$0.005](/docs/facebook-search-events#volume-pricing) |
 | Search Locations | Request | $0.004 | $0.004 |
+| Ad Library Search | Page | $0.007 | [$0.003](/docs/facebook-ads#volume-pricing) |
+| Ad Details | Request | $0.007 | [$0.003](/docs/facebook-ad#volume-pricing) |
+| Ad Variations | Page | $0.004 | [$0.001](/docs/facebook-ad-variations#volume-pricing) |
+| Advertiser Search | Request | $0.004 | [$0.001](/docs/facebook-advertisers#volume-pricing) |
+| Advertiser Targeting | Request | $0.004 | [$0.001](/docs/facebook-advertiser-targeting#volume-pricing) |
 
 <h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=instagram.com&sz=32" alt="Instagram" width="16" height="16"> Instagram</h3>
 
@@ -235,6 +240,262 @@ Select a discounted price to see the volume bands for that endpoint.
 | Category Details | Request | $0.004 | [$0.001](/docs/trustpilot-category#volume-pricing) |
 | Category Search | Request | $0.004 | [$0.001](/docs/trustpilot-categories#volume-pricing) |
 | User Profile | Request | $0.004 | [$0.001](/docs/trustpilot-user#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=g2.com&sz=32" alt="G2" width="16" height="16"> G2</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Product Search | Request | $0.005 | [$0.002](/docs/g2-products#volume-pricing) |
+| Product Details | Request | $0.005 | [$0.002](/docs/g2-product#volume-pricing) |
+| Product Reviews | Page | $0.005 | [$0.002](/docs/g2-product-reviews#volume-pricing) |
+| Review Details | Request | $0.005 | [$0.002](/docs/g2-review#volume-pricing) |
+| Product Pricing | Request | $0.005 | [$0.002](/docs/g2-product-pricing#volume-pricing) |
+| Product Features | Request | $0.006 | $0.006 |
+| Product Alternatives | Request | $0.005 | [$0.002](/docs/g2-product-alternatives#volume-pricing) |
+| Product Integrations | Page | $0.005 | [$0.002](/docs/g2-product-integrations#volume-pricing) |
+| Category Products | Request | $0.005 | [$0.002](/docs/g2-category-products#volume-pricing) |
+| Categories | Request | $0.004 | $0.004 |
+| Seller Search | Request | $0.005 | [$0.002](/docs/g2-sellers#volume-pricing) |
+| Seller Details | Request | $0.005 | [$0.002](/docs/g2-seller#volume-pricing) |
+| Product Autocomplete | Request | $0.002 | $0.002 |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=pinterest.com&sz=32" alt="Pinterest" width="16" height="16"> Pinterest</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Pin Search | Page | $0.012 | [$0.005](/docs/pinterest-pins#volume-pricing) |
+| User Search | Page | $0.004 | [$0.001](/docs/pinterest-users#volume-pricing) |
+| Board Search | Page | $0.004 | [$0.001](/docs/pinterest-boards#volume-pricing) |
+| Search Suggestions | Request | $0.004 | [$0.001](/docs/pinterest-autocomplete#volume-pricing) |
+| Pin Details | Request | $0.004 | [$0.001](/docs/pinterest-pin#volume-pricing) |
+| Pin Comments | Page | $0.004 | [$0.001](/docs/pinterest-pin-comments#volume-pricing) |
+| User Profile | Request | $0.004 | [$0.001](/docs/pinterest-user#volume-pricing) |
+| User Boards | Page | $0.004 | [$0.001](/docs/pinterest-user-boards#volume-pricing) |
+| User Pins | Page | $0.004 | [$0.001](/docs/pinterest-user-pins#volume-pricing) |
+| Board Details | Request | $0.004 | [$0.001](/docs/pinterest-board#volume-pricing) |
+| Board Pins | Page | $0.012 | [$0.005](/docs/pinterest-board-pins#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=snapchat.com&sz=32" alt="Snapchat" width="16" height="16"> Snapchat</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| User Profile | Request | $0.004 | [$0.001](/docs/snapchat-user#volume-pricing) |
+| User Stories | Request | $0.004 | [$0.001](/docs/snapchat-user-stories#volume-pricing) |
+| User Highlights | Request | $0.004 | [$0.001](/docs/snapchat-user-highlights#volume-pricing) |
+| User Lenses | Request | $0.004 | [$0.001](/docs/snapchat-user-lenses#volume-pricing) |
+| Trending Spotlight | Request | $0.004 | [$0.001](/docs/snapchat-trending#volume-pricing) |
+| Spotlight Details | Request | $0.004 | [$0.001](/docs/snapchat-spotlight#volume-pricing) |
+| Lens Directory | Request | $0.004 | [$0.001](/docs/snapchat-lenses#volume-pricing) |
+| Lens Details | Request | $0.004 | [$0.001](/docs/snapchat-lens#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=telegram.org&sz=32" alt="Telegram" width="16" height="16"> Telegram</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Channel Details | Request | $0.0075 | [$0.003](/docs/telegram-channel#volume-pricing) |
+| Channel Posts | Page | $0.005 | [$0.002](/docs/telegram-channel-posts#volume-pricing) |
+| Channel Search | Page | $0.005 | [$0.002](/docs/telegram-channel-search#volume-pricing) |
+| Post Details | Request | $0.004 | [$0.001](/docs/telegram-post#volume-pricing) |
+| Post Comments | Page | $0.005 | [$0.002](/docs/telegram-post-comments#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=quora.com&sz=32" alt="Quora" width="16" height="16"> Quora</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Question Details | Request | $0.005 | [$0.002](/docs/quora-question#volume-pricing) |
+| Question Answers | Page | $0.005 | [$0.002](/docs/quora-question-answers#volume-pricing) |
+| Question Followers | Page | $0.004 | [$0.001](/docs/quora-question-followers#volume-pricing) |
+| Question Comments | Page | $0.004 | [$0.001](/docs/quora-question-comments#volume-pricing) |
+| Answer Details | Request | $0.005 | [$0.002](/docs/quora-answer#volume-pricing) |
+| Answer Upvoters | Page | $0.004 | [$0.001](/docs/quora-answer-upvoters#volume-pricing) |
+| Answer Comments | Page | $0.004 | [$0.001](/docs/quora-answer-comments#volume-pricing) |
+| Comment Replies | Page | $0.004 | [$0.001](/docs/quora-comment-replies#volume-pricing) |
+| Post Details | Request | $0.004 | [$0.001](/docs/quora-post#volume-pricing) |
+| Post Comments | Page | $0.004 | [$0.001](/docs/quora-post-comments#volume-pricing) |
+| User Profile | Request | $0.004 | [$0.001](/docs/quora-user#volume-pricing) |
+| User Answers | Page | $0.005 | [$0.002](/docs/quora-user-answers#volume-pricing) |
+| User Questions | Page | $0.004 | [$0.001](/docs/quora-user-questions#volume-pricing) |
+| User Posts | Page | $0.005 | [$0.002](/docs/quora-user-posts#volume-pricing) |
+| User Followers | Page | $0.004 | [$0.001](/docs/quora-user-followers#volume-pricing) |
+| User Following | Page | $0.004 | [$0.001](/docs/quora-user-following#volume-pricing) |
+| User Spaces | Page | $0.004 | [$0.001](/docs/quora-user-spaces#volume-pricing) |
+| User Topics | Page | $0.004 | [$0.001](/docs/quora-user-topics#volume-pricing) |
+| Topic Details | Request | $0.004 | [$0.001](/docs/quora-topic#volume-pricing) |
+| Topic Answers | Page | $0.005 | [$0.002](/docs/quora-topic-answers#volume-pricing) |
+| Space Details | Request | $0.005 | [$0.002](/docs/quora-space#volume-pricing) |
+| Space Posts | Page | $0.005 | [$0.002](/docs/quora-space-posts#volume-pricing) |
+| Space People | Page | $0.004 | [$0.001](/docs/quora-space-people#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=twitch.tv&sz=32" alt="Twitch" width="16" height="16"> Twitch</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Channel Search | Request | $0.004 | [$0.001](/docs/twitch-channels#volume-pricing) |
+| Game Search | Request | $0.004 | [$0.001](/docs/twitch-games#volume-pricing) |
+| Top Games | Request | $0.004 | [$0.001](/docs/twitch-top-games#volume-pricing) |
+| Top Streams | Request | $0.004 | [$0.001](/docs/twitch-top-streams#volume-pricing) |
+| Channel Details | Request | $0.004 | [$0.001](/docs/twitch-channel#volume-pricing) |
+| Channel Stream | Request | $0.004 | [$0.001](/docs/twitch-channel-stream#volume-pricing) |
+| Channel Videos | Request | $0.004 | [$0.001](/docs/twitch-channel-videos#volume-pricing) |
+| Channel Clips | Request | $0.004 | [$0.001](/docs/twitch-channel-clips#volume-pricing) |
+| Channel Schedule | Request | $0.004 | [$0.001](/docs/twitch-channel-schedule#volume-pricing) |
+| Game Details | Request | $0.004 | [$0.001](/docs/twitch-game#volume-pricing) |
+| Game Clips | Request | $0.004 | [$0.001](/docs/twitch-game-clips#volume-pricing) |
+| Game Videos | Request | $0.004 | [$0.001](/docs/twitch-game-videos#volume-pricing) |
+| Team Details | Request | $0.004 | [$0.001](/docs/twitch-team#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=yelp.com&sz=32" alt="Yelp" width="16" height="16"> Yelp</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Business Search | Request | $0.004 | [$0.001](/docs/yelp-businesses#volume-pricing) |
+| Area Search | Page | $0.005 | [$0.002](/docs/yelp-businesses-area#volume-pricing) |
+| Business Details | Request | $0.004 | [$0.001](/docs/yelp-business#volume-pricing) |
+| Business Reviews | Page | $0.004 | [$0.001](/docs/yelp-business-reviews#volume-pricing) |
+| Business Photos | Request | $0.004 | [$0.001](/docs/yelp-business-photos#volume-pricing) |
+| Business Menu | Request | $0.004 | [$0.001](/docs/yelp-business-menu#volume-pricing) |
+| Popular Dishes | Request | $0.004 | [$0.001](/docs/yelp-business-dishes#volume-pricing) |
+| Review Highlights | Request | $0.004 | [$0.001](/docs/yelp-business-highlights#volume-pricing) |
+| Find Business | Request | $0.004 | [$0.001](/docs/yelp-business-find#volume-pricing) |
+| Business ID Lookup | Request | $0.004 | [$0.001](/docs/yelp-business-lookup#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=glassdoor.com&sz=32" alt="Glassdoor" width="16" height="16"> Glassdoor</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Company Search | Request | $0.004 | [$0.001](/docs/glassdoor-companies#volume-pricing) |
+| Company Details | Request | $0.004 | [$0.001](/docs/glassdoor-company#volume-pricing) |
+| Company Reviews | Request | $0.004 | [$0.001](/docs/glassdoor-company-reviews#volume-pricing) |
+| Company Jobs | Page | $0.004 | [$0.001](/docs/glassdoor-company-jobs#volume-pricing) |
+| Company Interviews | Page | $0.004 | [$0.001](/docs/glassdoor-company-interviews#volume-pricing) |
+| Company Salaries | Page | $0.004 | [$0.001](/docs/glassdoor-company-salaries#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=indeed.com&sz=32" alt="Indeed" width="16" height="16"> Indeed</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Job Search | Page | $0.004 | [$0.001](/docs/indeed-jobs#volume-pricing) |
+| Job Details | Request | $0.004 | [$0.001](/docs/indeed-job#volume-pricing) |
+| Company Search | Request | $0.004 | [$0.001](/docs/indeed-companies#volume-pricing) |
+| Company Details | Request | $0.005 | [$0.002](/docs/indeed-company#volume-pricing) |
+| Company Reviews | Page | $0.004 | [$0.001](/docs/indeed-company-reviews#volume-pricing) |
+| Company Salaries | Request | $0.004 | [$0.001](/docs/indeed-company-salaries#volume-pricing) |
+| Salary Estimate | Request | $0.004 | [$0.001](/docs/indeed-salary#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=crunchbase.com&sz=32" alt="Crunchbase" width="16" height="16"> Crunchbase</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Company Search | Page | $0.004 | [$0.001](/docs/crunchbase-companies#volume-pricing) |
+| Investor Search | Page | $0.004 | [$0.001](/docs/crunchbase-investors#volume-pricing) |
+| People Search | Page | $0.004 | [$0.001](/docs/crunchbase-people#volume-pricing) |
+| Funding Round Search | Page | $0.004 | [$0.001](/docs/crunchbase-funding-rounds#volume-pricing) |
+| Acquisition Search | Page | $0.004 | [$0.001](/docs/crunchbase-acquisitions#volume-pricing) |
+| IPO Search | Page | $0.004 | [$0.001](/docs/crunchbase-ipos#volume-pricing) |
+| Event Search | Page | $0.004 | [$0.001](/docs/crunchbase-events#volume-pricing) |
+| Hub Search | Page | $0.004 | [$0.001](/docs/crunchbase-hubs#volume-pricing) |
+| School Search | Page | $0.004 | [$0.001](/docs/crunchbase-schools#volume-pricing) |
+| News | Request | $0.004 | [$0.001](/docs/crunchbase-news#volume-pricing) |
+| Autocomplete | Request | $0.004 | [$0.001](/docs/crunchbase-autocomplete#volume-pricing) |
+| Company Lookup | Request | $0.004 | [$0.001](/docs/crunchbase-company-lookup#volume-pricing) |
+| Company Details | Request | $0.005 | [$0.002](/docs/crunchbase-company#volume-pricing) |
+| Company Lists | Page | $0.004 | [$0.001](/docs/crunchbase-company-list#volume-pricing) |
+| Person Details | Request | $0.004 | [$0.001](/docs/crunchbase-person#volume-pricing) |
+| Person Lists | Page | $0.004 | [$0.001](/docs/crunchbase-person-list#volume-pricing) |
+| Funding Round Details | Request | $0.004 | [$0.001](/docs/crunchbase-funding-round#volume-pricing) |
+| Funding Round Investors | Page | $0.004 | [$0.001](/docs/crunchbase-funding-round-investors#volume-pricing) |
+| Acquisition Details | Request | $0.004 | [$0.001](/docs/crunchbase-acquisition#volume-pricing) |
+| IPO Details | Request | $0.004 | [$0.001](/docs/crunchbase-ipo#volume-pricing) |
+| Fund Details | Request | $0.004 | [$0.001](/docs/crunchbase-fund#volume-pricing) |
+| Event Details | Request | $0.004 | [$0.001](/docs/crunchbase-event#volume-pricing) |
+| Event Lists | Page | $0.004 | [$0.001](/docs/crunchbase-event-list#volume-pricing) |
+| Hub Details | Request | $0.004 | [$0.001](/docs/crunchbase-hub#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=play.google.com&sz=32" alt="Google Play" width="16" height="16"> Google Play</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| App Search | Page | $0.005 | [$0.002](/docs/googleplay-apps#volume-pricing) |
+| Search Suggestions | Request | $0.004 | [$0.001](/docs/googleplay-autocomplete#volume-pricing) |
+| App Details | Request | $0.004 | [$0.001](/docs/googleplay-app#volume-pricing) |
+| Bulk App Details | Request | $0.004 | [$0.001](/docs/googleplay-apps-bulk#volume-pricing) |
+| App Reviews | Page | $0.004 | [$0.001](/docs/googleplay-app-reviews#volume-pricing) |
+| Similar Apps | Page | $0.004 | [$0.001](/docs/googleplay-app-similar#volume-pricing) |
+| App Data Safety | Request | $0.004 | [$0.001](/docs/googleplay-app-data-safety#volume-pricing) |
+| App Permissions | Request | $0.004 | [$0.001](/docs/googleplay-app-permissions#volume-pricing) |
+| Developer Apps | Page | $0.004 | [$0.001](/docs/googleplay-developer-apps#volume-pricing) |
+| Top Charts | Request | $0.005 | [$0.002](/docs/googleplay-top-charts#volume-pricing) |
+| Categories | Request | $0.004 | [$0.001](/docs/googleplay-categories#volume-pricing) |
+| Sitemap | Request | $0.004 | [$0.001](/docs/googleplay-sitemap#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=apple.com&sz=32" alt="App Store" width="16" height="16"> App Store</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| App Search | Request | $0.004 | [$0.001](/docs/appstore-apps#volume-pricing) |
+| App Details | Request | $0.004 | [$0.001](/docs/appstore-app#volume-pricing) |
+| Bulk App Details | Request | $0.004 | [$0.001](/docs/appstore-apps-bulk#volume-pricing) |
+| App Reviews | Page | $0.004 | [$0.001](/docs/appstore-app-reviews#volume-pricing) |
+| Developer Apps | Request | $0.004 | [$0.001](/docs/appstore-app-developer-apps#volume-pricing) |
+| Top Charts | Request | $0.004 | [$0.001](/docs/appstore-top-charts#volume-pricing) |
+| Categories | Request | $0.004 | [$0.001](/docs/appstore-categories#volume-pricing) |
+| New Apps | Request | $0.004 | [$0.001](/docs/appstore-new-apps#volume-pricing) |
+| Sitemap | Request | $0.004 | [$0.001](/docs/appstore-sitemap#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=capterra.com&sz=32" alt="Capterra" width="16" height="16"> Capterra</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Product Search | Request | $0.004 | [$0.001](/docs/capterra-products#volume-pricing) |
+| Product Autocomplete | Request | $0.004 | [$0.001](/docs/capterra-products-autocomplete#volume-pricing) |
+| Product Details | Request | $0.005 | [$0.002](/docs/capterra-product#volume-pricing) |
+| Product Reviews | Page | $0.004 | [$0.001](/docs/capterra-product-reviews#volume-pricing) |
+| Product Pricing | Request | $0.004 | [$0.001](/docs/capterra-product-pricing#volume-pricing) |
+| Product Alternatives | Request | $0.004 | [$0.001](/docs/capterra-product-alternatives#volume-pricing) |
+| Product Comparison | Request | $0.006 | [$0.003](/docs/capterra-products-compare#volume-pricing) |
+| Category Products | Request | $0.005 | [$0.002](/docs/capterra-category-products#volume-pricing) |
+| Categories | Request | $0.004 | [$0.001](/docs/capterra-categories#volume-pricing) |
+| Sitemap | Request | $0.004 | [$0.001](/docs/capterra-sitemap#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=producthunt.com&sz=32" alt="Product Hunt" width="16" height="16"> Product Hunt</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Posts | Request | $0.004 | [$0.001](/docs/producthunt-posts#volume-pricing) |
+| Post Details | Request | $0.004 | [$0.001](/docs/producthunt-post#volume-pricing) |
+| Product Search | Request | $0.004 | [$0.001](/docs/producthunt-products#volume-pricing) |
+| Product Reviews | Page | $0.004 | [$0.001](/docs/producthunt-product-reviews#volume-pricing) |
+| User Search | Request | $0.004 | [$0.001](/docs/producthunt-users#volume-pricing) |
+| User Profile | Request | $0.004 | [$0.001](/docs/producthunt-user#volume-pricing) |
+| Topics | Request | $0.004 | [$0.001](/docs/producthunt-topics#volume-pricing) |
+| Topic Posts | Request | $0.004 | [$0.001](/docs/producthunt-topic-posts#volume-pricing) |
+| Categories | Request | $0.004 | [$0.001](/docs/producthunt-categories#volume-pricing) |
+| Category Products | Request | $0.004 | [$0.001](/docs/producthunt-category-products#volume-pricing) |
+| Collections | Request | $0.004 | [$0.001](/docs/producthunt-collections#volume-pricing) |
+| Collection Details | Request | $0.004 | [$0.001](/docs/producthunt-collection#volume-pricing) |
+| Discussions | Request | $0.004 | [$0.001](/docs/producthunt-discussions#volume-pricing) |
+| Discussion Details | Request | $0.004 | [$0.001](/docs/producthunt-discussion#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=medium.com&sz=32" alt="Medium" width="16" height="16"> Medium</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Article Search | Page | $0.004 | [$0.001](/docs/medium-articles#volume-pricing) |
+| User Search | Page | $0.004 | [$0.001](/docs/medium-users#volume-pricing) |
+| Publication Search | Page | $0.004 | [$0.001](/docs/medium-publications#volume-pricing) |
+| Tag Search | Page | $0.004 | [$0.001](/docs/medium-tags#volume-pricing) |
+| User Profile | Request | $0.004 | [$0.001](/docs/medium-user#volume-pricing) |
+| User Articles | Page | $0.004 | [$0.001](/docs/medium-user-articles#volume-pricing) |
+| User Top Articles | Request | $0.004 | [$0.001](/docs/medium-user-top-articles#volume-pricing) |
+| User Followers | Page | $0.004 | [$0.001](/docs/medium-user-followers#volume-pricing) |
+| User Following | Page | $0.004 | [$0.001](/docs/medium-user-following#volume-pricing) |
+| Article Details | Request | $0.004 | [$0.001](/docs/medium-article#volume-pricing) |
+| Article Content | Request | $0.004 | [$0.001](/docs/medium-article-content#volume-pricing) |
+| Article Responses | Page | $0.004 | [$0.001](/docs/medium-article-responses#volume-pricing) |
+| Publication Details | Request | $0.004 | [$0.001](/docs/medium-publication#volume-pricing) |
+| Publication Articles | Page | $0.004 | [$0.001](/docs/medium-publication-articles#volume-pricing) |
+| Tag Articles | Page | $0.004 | [$0.001](/docs/medium-tag-articles#volume-pricing) |
+| List Details | Page | $0.004 | [$0.001](/docs/medium-list#volume-pricing) |
 
 ## How billing works
 

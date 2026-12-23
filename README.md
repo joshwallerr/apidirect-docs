@@ -2,7 +2,7 @@
 
 Official documentation for [API Direct](https://apidirect.io) — a pay-as-you-go social media, web and news API.
 
-Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, Instagram, Threads, Truth Social, TikTok, Reddit, YouTube, web forums, news, Google Search and Google Maps through a unified REST API.
+Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, Instagram, Threads, Truth Social, TikTok, Reddit, YouTube, Pinterest, Snapchat, Telegram, Quora, Twitch, Medium, Yelp, G2, Capterra, Glassdoor, Indeed, Crunchbase, Product Hunt, Google Play, the App Store, Trustpilot, Amazon, web forums, news, Google Search and Google Maps through a unified REST API.
 
 **Base URL:** `https://apidirect.io`
 
@@ -85,6 +85,11 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | Search Videos | $0.008/page | [facebook-search-videos.md](endpoints/facebook-search-videos.md) |
 | Search Events | $0.008/page | [facebook-search-events.md](endpoints/facebook-search-events.md) |
 | Search Locations | $0.004/request | [facebook-search-locations.md](endpoints/facebook-search-locations.md) |
+| Ad Library Search | $0.007/page | [facebook-ads.md](endpoints/facebook-ads.md) |
+| Ad Details | $0.007/request | [facebook-ad.md](endpoints/facebook-ad.md) |
+| Ad Variations | $0.004/page | [facebook-ad-variations.md](endpoints/facebook-ad-variations.md) |
+| Advertiser Search | $0.004/request | [facebook-advertisers.md](endpoints/facebook-advertisers.md) |
+| Advertiser Targeting | $0.004/request | [facebook-advertiser-targeting.md](endpoints/facebook-advertiser-targeting.md) |
 
 ### Reddit
 
@@ -236,6 +241,262 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | Category Search | $0.004/request | [trustpilot-categories.md](endpoints/trustpilot-categories.md) |
 | User Profile | $0.004/request | [trustpilot-user.md](endpoints/trustpilot-user.md) |
 | Category IDs | Reference — free | [trustpilot-category-ids.md](endpoints/trustpilot-category-ids.md) |
+
+### G2
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Product Search | $0.005/request | [g2-products.md](endpoints/g2-products.md) |
+| Product Details | $0.005/request | [g2-product.md](endpoints/g2-product.md) |
+| Product Reviews | $0.005/page | [g2-product-reviews.md](endpoints/g2-product-reviews.md) |
+| Review Details | $0.005/request | [g2-review.md](endpoints/g2-review.md) |
+| Product Pricing | $0.005/request | [g2-product-pricing.md](endpoints/g2-product-pricing.md) |
+| Product Features | $0.006/request | [g2-product-features.md](endpoints/g2-product-features.md) |
+| Product Alternatives | $0.005/request | [g2-product-alternatives.md](endpoints/g2-product-alternatives.md) |
+| Product Integrations | $0.005/page | [g2-product-integrations.md](endpoints/g2-product-integrations.md) |
+| Category Products | $0.005/request | [g2-category-products.md](endpoints/g2-category-products.md) |
+| Categories | $0.004/request | [g2-categories.md](endpoints/g2-categories.md) |
+| Seller Search | $0.005/request | [g2-sellers.md](endpoints/g2-sellers.md) |
+| Seller Details | $0.005/request | [g2-seller.md](endpoints/g2-seller.md) |
+| Product Autocomplete | $0.002/request | [g2-products-autocomplete.md](endpoints/g2-products-autocomplete.md) |
+
+### Pinterest
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Pin Search | $0.012/page | [pinterest-pins.md](endpoints/pinterest-pins.md) |
+| User Search | $0.004/page | [pinterest-users.md](endpoints/pinterest-users.md) |
+| Board Search | $0.004/page | [pinterest-boards.md](endpoints/pinterest-boards.md) |
+| Search Suggestions | $0.004/request | [pinterest-autocomplete.md](endpoints/pinterest-autocomplete.md) |
+| Pin Details | $0.004/request | [pinterest-pin.md](endpoints/pinterest-pin.md) |
+| Pin Comments | $0.004/page | [pinterest-pin-comments.md](endpoints/pinterest-pin-comments.md) |
+| User Profile | $0.004/request | [pinterest-user.md](endpoints/pinterest-user.md) |
+| User Boards | $0.004/page | [pinterest-user-boards.md](endpoints/pinterest-user-boards.md) |
+| User Pins | $0.004/page | [pinterest-user-pins.md](endpoints/pinterest-user-pins.md) |
+| Board Details | $0.004/request | [pinterest-board.md](endpoints/pinterest-board.md) |
+| Board Pins | $0.012/page | [pinterest-board-pins.md](endpoints/pinterest-board-pins.md) |
+
+### Snapchat
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| User Profile | $0.004/request | [snapchat-user.md](endpoints/snapchat-user.md) |
+| User Stories | $0.004/request | [snapchat-user-stories.md](endpoints/snapchat-user-stories.md) |
+| User Highlights | $0.004/request | [snapchat-user-highlights.md](endpoints/snapchat-user-highlights.md) |
+| User Lenses | $0.004/request | [snapchat-user-lenses.md](endpoints/snapchat-user-lenses.md) |
+| Trending Spotlight | $0.004/request | [snapchat-trending.md](endpoints/snapchat-trending.md) |
+| Spotlight Details | $0.004/request | [snapchat-spotlight.md](endpoints/snapchat-spotlight.md) |
+| Lens Directory | $0.004/request | [snapchat-lenses.md](endpoints/snapchat-lenses.md) |
+| Lens Details | $0.004/request | [snapchat-lens.md](endpoints/snapchat-lens.md) |
+
+### Telegram
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Channel Details | $0.0075/request | [telegram-channel.md](endpoints/telegram-channel.md) |
+| Channel Posts | $0.005/page | [telegram-channel-posts.md](endpoints/telegram-channel-posts.md) |
+| Channel Search | $0.005/page | [telegram-channel-search.md](endpoints/telegram-channel-search.md) |
+| Post Details | $0.004/request | [telegram-post.md](endpoints/telegram-post.md) |
+| Post Comments | $0.005/page | [telegram-post-comments.md](endpoints/telegram-post-comments.md) |
+
+### Quora
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Question Details | $0.005/request | [quora-question.md](endpoints/quora-question.md) |
+| Question Answers | $0.005/page | [quora-question-answers.md](endpoints/quora-question-answers.md) |
+| Question Followers | $0.004/page | [quora-question-followers.md](endpoints/quora-question-followers.md) |
+| Question Comments | $0.004/page | [quora-question-comments.md](endpoints/quora-question-comments.md) |
+| Answer Details | $0.005/request | [quora-answer.md](endpoints/quora-answer.md) |
+| Answer Upvoters | $0.004/page | [quora-answer-upvoters.md](endpoints/quora-answer-upvoters.md) |
+| Answer Comments | $0.004/page | [quora-answer-comments.md](endpoints/quora-answer-comments.md) |
+| Comment Replies | $0.004/page | [quora-comment-replies.md](endpoints/quora-comment-replies.md) |
+| Post Details | $0.004/request | [quora-post.md](endpoints/quora-post.md) |
+| Post Comments | $0.004/page | [quora-post-comments.md](endpoints/quora-post-comments.md) |
+| User Profile | $0.004/request | [quora-user.md](endpoints/quora-user.md) |
+| User Answers | $0.005/page | [quora-user-answers.md](endpoints/quora-user-answers.md) |
+| User Questions | $0.004/page | [quora-user-questions.md](endpoints/quora-user-questions.md) |
+| User Posts | $0.005/page | [quora-user-posts.md](endpoints/quora-user-posts.md) |
+| User Followers | $0.004/page | [quora-user-followers.md](endpoints/quora-user-followers.md) |
+| User Following | $0.004/page | [quora-user-following.md](endpoints/quora-user-following.md) |
+| User Spaces | $0.004/page | [quora-user-spaces.md](endpoints/quora-user-spaces.md) |
+| User Topics | $0.004/page | [quora-user-topics.md](endpoints/quora-user-topics.md) |
+| Topic Details | $0.004/request | [quora-topic.md](endpoints/quora-topic.md) |
+| Topic Answers | $0.005/page | [quora-topic-answers.md](endpoints/quora-topic-answers.md) |
+| Space Details | $0.005/request | [quora-space.md](endpoints/quora-space.md) |
+| Space Posts | $0.005/page | [quora-space-posts.md](endpoints/quora-space-posts.md) |
+| Space People | $0.004/page | [quora-space-people.md](endpoints/quora-space-people.md) |
+
+### Twitch
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Channel Search | $0.004/request | [twitch-channels.md](endpoints/twitch-channels.md) |
+| Game Search | $0.004/request | [twitch-games.md](endpoints/twitch-games.md) |
+| Top Games | $0.004/request | [twitch-top-games.md](endpoints/twitch-top-games.md) |
+| Top Streams | $0.004/request | [twitch-top-streams.md](endpoints/twitch-top-streams.md) |
+| Channel Details | $0.004/request | [twitch-channel.md](endpoints/twitch-channel.md) |
+| Channel Stream | $0.004/request | [twitch-channel-stream.md](endpoints/twitch-channel-stream.md) |
+| Channel Videos | $0.004/request | [twitch-channel-videos.md](endpoints/twitch-channel-videos.md) |
+| Channel Clips | $0.004/request | [twitch-channel-clips.md](endpoints/twitch-channel-clips.md) |
+| Channel Schedule | $0.004/request | [twitch-channel-schedule.md](endpoints/twitch-channel-schedule.md) |
+| Game Details | $0.004/request | [twitch-game.md](endpoints/twitch-game.md) |
+| Game Clips | $0.004/request | [twitch-game-clips.md](endpoints/twitch-game-clips.md) |
+| Game Videos | $0.004/request | [twitch-game-videos.md](endpoints/twitch-game-videos.md) |
+| Team Details | $0.004/request | [twitch-team.md](endpoints/twitch-team.md) |
+
+### Yelp
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Business Search | $0.004/request | [yelp-businesses.md](endpoints/yelp-businesses.md) |
+| Area Search | $0.005/page | [yelp-businesses-area.md](endpoints/yelp-businesses-area.md) |
+| Business Details | $0.004/request | [yelp-business.md](endpoints/yelp-business.md) |
+| Business Reviews | $0.004/page | [yelp-business-reviews.md](endpoints/yelp-business-reviews.md) |
+| Business Photos | $0.004/request | [yelp-business-photos.md](endpoints/yelp-business-photos.md) |
+| Business Menu | $0.004/request | [yelp-business-menu.md](endpoints/yelp-business-menu.md) |
+| Popular Dishes | $0.004/request | [yelp-business-dishes.md](endpoints/yelp-business-dishes.md) |
+| Review Highlights | $0.004/request | [yelp-business-highlights.md](endpoints/yelp-business-highlights.md) |
+| Find Business | $0.004/request | [yelp-business-find.md](endpoints/yelp-business-find.md) |
+| Business ID Lookup | $0.004/request | [yelp-business-lookup.md](endpoints/yelp-business-lookup.md) |
+
+### Glassdoor
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Company Search | $0.004/request | [glassdoor-companies.md](endpoints/glassdoor-companies.md) |
+| Company Details | $0.004/request | [glassdoor-company.md](endpoints/glassdoor-company.md) |
+| Company Reviews | $0.004/request | [glassdoor-company-reviews.md](endpoints/glassdoor-company-reviews.md) |
+| Company Jobs | $0.004/page | [glassdoor-company-jobs.md](endpoints/glassdoor-company-jobs.md) |
+| Company Interviews | $0.004/page | [glassdoor-company-interviews.md](endpoints/glassdoor-company-interviews.md) |
+| Company Salaries | $0.004/page | [glassdoor-company-salaries.md](endpoints/glassdoor-company-salaries.md) |
+
+### Indeed
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Job Search | $0.004/page | [indeed-jobs.md](endpoints/indeed-jobs.md) |
+| Job Details | $0.004/request | [indeed-job.md](endpoints/indeed-job.md) |
+| Company Search | $0.004/request | [indeed-companies.md](endpoints/indeed-companies.md) |
+| Company Details | $0.005/request | [indeed-company.md](endpoints/indeed-company.md) |
+| Company Reviews | $0.004/page | [indeed-company-reviews.md](endpoints/indeed-company-reviews.md) |
+| Company Salaries | $0.004/request | [indeed-company-salaries.md](endpoints/indeed-company-salaries.md) |
+| Salary Estimate | $0.004/request | [indeed-salary.md](endpoints/indeed-salary.md) |
+
+### Crunchbase
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Company Search | $0.004/page | [crunchbase-companies.md](endpoints/crunchbase-companies.md) |
+| Investor Search | $0.004/page | [crunchbase-investors.md](endpoints/crunchbase-investors.md) |
+| People Search | $0.004/page | [crunchbase-people.md](endpoints/crunchbase-people.md) |
+| Funding Round Search | $0.004/page | [crunchbase-funding-rounds.md](endpoints/crunchbase-funding-rounds.md) |
+| Acquisition Search | $0.004/page | [crunchbase-acquisitions.md](endpoints/crunchbase-acquisitions.md) |
+| IPO Search | $0.004/page | [crunchbase-ipos.md](endpoints/crunchbase-ipos.md) |
+| Event Search | $0.004/page | [crunchbase-events.md](endpoints/crunchbase-events.md) |
+| Hub Search | $0.004/page | [crunchbase-hubs.md](endpoints/crunchbase-hubs.md) |
+| School Search | $0.004/page | [crunchbase-schools.md](endpoints/crunchbase-schools.md) |
+| News | $0.004/request | [crunchbase-news.md](endpoints/crunchbase-news.md) |
+| Autocomplete | $0.004/request | [crunchbase-autocomplete.md](endpoints/crunchbase-autocomplete.md) |
+| Company Lookup | $0.004/request | [crunchbase-company-lookup.md](endpoints/crunchbase-company-lookup.md) |
+| Company Details | $0.005/request | [crunchbase-company.md](endpoints/crunchbase-company.md) |
+| Company Lists | $0.004/page | [crunchbase-company-list.md](endpoints/crunchbase-company-list.md) |
+| Person Details | $0.004/request | [crunchbase-person.md](endpoints/crunchbase-person.md) |
+| Person Lists | $0.004/page | [crunchbase-person-list.md](endpoints/crunchbase-person-list.md) |
+| Funding Round Details | $0.004/request | [crunchbase-funding-round.md](endpoints/crunchbase-funding-round.md) |
+| Funding Round Investors | $0.004/page | [crunchbase-funding-round-investors.md](endpoints/crunchbase-funding-round-investors.md) |
+| Acquisition Details | $0.004/request | [crunchbase-acquisition.md](endpoints/crunchbase-acquisition.md) |
+| IPO Details | $0.004/request | [crunchbase-ipo.md](endpoints/crunchbase-ipo.md) |
+| Fund Details | $0.004/request | [crunchbase-fund.md](endpoints/crunchbase-fund.md) |
+| Event Details | $0.004/request | [crunchbase-event.md](endpoints/crunchbase-event.md) |
+| Event Lists | $0.004/page | [crunchbase-event-list.md](endpoints/crunchbase-event-list.md) |
+| Hub Details | $0.004/request | [crunchbase-hub.md](endpoints/crunchbase-hub.md) |
+
+### Google Play
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| App Search | $0.005/page | [googleplay-apps.md](endpoints/googleplay-apps.md) |
+| Search Suggestions | $0.004/request | [googleplay-autocomplete.md](endpoints/googleplay-autocomplete.md) |
+| App Details | $0.004/request | [googleplay-app.md](endpoints/googleplay-app.md) |
+| Bulk App Details | $0.004/request | [googleplay-apps-bulk.md](endpoints/googleplay-apps-bulk.md) |
+| App Reviews | $0.004/page | [googleplay-app-reviews.md](endpoints/googleplay-app-reviews.md) |
+| Similar Apps | $0.004/page | [googleplay-app-similar.md](endpoints/googleplay-app-similar.md) |
+| App Data Safety | $0.004/request | [googleplay-app-data-safety.md](endpoints/googleplay-app-data-safety.md) |
+| App Permissions | $0.004/request | [googleplay-app-permissions.md](endpoints/googleplay-app-permissions.md) |
+| Developer Apps | $0.004/page | [googleplay-developer-apps.md](endpoints/googleplay-developer-apps.md) |
+| Top Charts | $0.005/request | [googleplay-top-charts.md](endpoints/googleplay-top-charts.md) |
+| Categories | $0.004/request | [googleplay-categories.md](endpoints/googleplay-categories.md) |
+| Sitemap | $0.004/request | [googleplay-sitemap.md](endpoints/googleplay-sitemap.md) |
+
+### App Store
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| App Search | $0.004/request | [appstore-apps.md](endpoints/appstore-apps.md) |
+| App Details | $0.004/request | [appstore-app.md](endpoints/appstore-app.md) |
+| Bulk App Details | $0.004/request | [appstore-apps-bulk.md](endpoints/appstore-apps-bulk.md) |
+| App Reviews | $0.004/page | [appstore-app-reviews.md](endpoints/appstore-app-reviews.md) |
+| Developer Apps | $0.004/request | [appstore-app-developer-apps.md](endpoints/appstore-app-developer-apps.md) |
+| Top Charts | $0.004/request | [appstore-top-charts.md](endpoints/appstore-top-charts.md) |
+| Categories | $0.004/request | [appstore-categories.md](endpoints/appstore-categories.md) |
+| New Apps | $0.004/request | [appstore-new-apps.md](endpoints/appstore-new-apps.md) |
+| Sitemap | $0.004/request | [appstore-sitemap.md](endpoints/appstore-sitemap.md) |
+
+### Capterra
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Product Search | $0.004/request | [capterra-products.md](endpoints/capterra-products.md) |
+| Product Autocomplete | $0.004/request | [capterra-products-autocomplete.md](endpoints/capterra-products-autocomplete.md) |
+| Product Details | $0.005/request | [capterra-product.md](endpoints/capterra-product.md) |
+| Product Reviews | $0.004/page | [capterra-product-reviews.md](endpoints/capterra-product-reviews.md) |
+| Product Pricing | $0.004/request | [capterra-product-pricing.md](endpoints/capterra-product-pricing.md) |
+| Product Alternatives | $0.004/request | [capterra-product-alternatives.md](endpoints/capterra-product-alternatives.md) |
+| Product Comparison | $0.006/request | [capterra-products-compare.md](endpoints/capterra-products-compare.md) |
+| Category Products | $0.005/request | [capterra-category-products.md](endpoints/capterra-category-products.md) |
+| Categories | $0.004/request | [capterra-categories.md](endpoints/capterra-categories.md) |
+| Sitemap | $0.004/request | [capterra-sitemap.md](endpoints/capterra-sitemap.md) |
+
+### Product Hunt
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Posts | $0.004/request | [producthunt-posts.md](endpoints/producthunt-posts.md) |
+| Post Details | $0.004/request | [producthunt-post.md](endpoints/producthunt-post.md) |
+| Product Search | $0.004/request | [producthunt-products.md](endpoints/producthunt-products.md) |
+| Product Reviews | $0.004/page | [producthunt-product-reviews.md](endpoints/producthunt-product-reviews.md) |
+| User Search | $0.004/request | [producthunt-users.md](endpoints/producthunt-users.md) |
+| User Profile | $0.004/request | [producthunt-user.md](endpoints/producthunt-user.md) |
+| Topics | $0.004/request | [producthunt-topics.md](endpoints/producthunt-topics.md) |
+| Topic Posts | $0.004/request | [producthunt-topic-posts.md](endpoints/producthunt-topic-posts.md) |
+| Categories | $0.004/request | [producthunt-categories.md](endpoints/producthunt-categories.md) |
+| Category Products | $0.004/request | [producthunt-category-products.md](endpoints/producthunt-category-products.md) |
+| Collections | $0.004/request | [producthunt-collections.md](endpoints/producthunt-collections.md) |
+| Collection Details | $0.004/request | [producthunt-collection.md](endpoints/producthunt-collection.md) |
+| Discussions | $0.004/request | [producthunt-discussions.md](endpoints/producthunt-discussions.md) |
+| Discussion Details | $0.004/request | [producthunt-discussion.md](endpoints/producthunt-discussion.md) |
+
+### Medium
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Article Search | $0.004/page | [medium-articles.md](endpoints/medium-articles.md) |
+| User Search | $0.004/page | [medium-users.md](endpoints/medium-users.md) |
+| Publication Search | $0.004/page | [medium-publications.md](endpoints/medium-publications.md) |
+| Tag Search | $0.004/page | [medium-tags.md](endpoints/medium-tags.md) |
+| User Profile | $0.004/request | [medium-user.md](endpoints/medium-user.md) |
+| User Articles | $0.004/page | [medium-user-articles.md](endpoints/medium-user-articles.md) |
+| User Top Articles | $0.004/request | [medium-user-top-articles.md](endpoints/medium-user-top-articles.md) |
+| User Followers | $0.004/page | [medium-user-followers.md](endpoints/medium-user-followers.md) |
+| User Following | $0.004/page | [medium-user-following.md](endpoints/medium-user-following.md) |
+| Article Details | $0.004/request | [medium-article.md](endpoints/medium-article.md) |
+| Article Content | $0.004/request | [medium-article-content.md](endpoints/medium-article-content.md) |
+| Article Responses | $0.004/page | [medium-article-responses.md](endpoints/medium-article-responses.md) |
+| Publication Details | $0.004/request | [medium-publication.md](endpoints/medium-publication.md) |
+| Publication Articles | $0.004/page | [medium-publication-articles.md](endpoints/medium-publication-articles.md) |
+| Tag Articles | $0.004/page | [medium-tag-articles.md](endpoints/medium-tag-articles.md) |
+| List Details | $0.004/page | [medium-list.md](endpoints/medium-list.md) |
 
 ### Google, Web & Places
 

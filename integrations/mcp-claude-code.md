@@ -10,7 +10,7 @@ Run this command, replacing `YOUR_API_KEY` with your key from the [API Keys](htt
 claude mcp add --transport http apidirect "https://apidirect.io/mcp?token=YOUR_API_KEY"
 ```
 
-That's it. Claude Code can now search LinkedIn, Twitter/X, Facebook, Reddit, YouTube, Instagram, TikTok, forums, and news articles.
+That's it. Claude Code can now search LinkedIn, Twitter/X, Facebook, Reddit, YouTube, Instagram, TikTok, Pinterest, Snapchat, Telegram, Quora, Twitch, Medium, Yelp, G2, Capterra, Glassdoor, Indeed, Crunchbase, Product Hunt, Google Play, the App Store, forums, and news articles.
 
 ## Usage
 
@@ -29,7 +29,7 @@ Claude Code will automatically call the right tool and return results.
 
 ## Available Tools
 
-All API Direct endpoints are available as MCP tools. This includes search across LinkedIn, Twitter/X, Facebook, Reddit, YouTube, Instagram, TikTok, forums, and news — as well as platform-specific tools for Twitter user profiles, Facebook pages/groups, and more. See the [endpoint documentation](/docs/linkedin-posts) for the full list.
+All API Direct endpoints are available as MCP tools. This includes search across LinkedIn, Twitter/X, Facebook, Reddit, YouTube, Instagram, TikTok, Pinterest, Snapchat, Telegram, Quora, Twitch, Medium, forums, and news — as well as tools for reviews (Trustpilot, Yelp, G2, Capterra, Glassdoor, Indeed), app stores (Google Play, App Store), company data (Crunchbase, Product Hunt), Twitter user profiles, Facebook pages/groups, and more. See the [endpoint documentation](/docs/linkedin-posts) for the full list.
 
 ## Removing the Server
 
