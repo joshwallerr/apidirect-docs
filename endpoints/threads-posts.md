@@ -28,6 +28,7 @@ Each page counts as one request. Free pages count toward the first band. Only pa
 |-----------|----------|-------------|
 | `query` | Yes | Search keyword (max 500 characters) |
 | `pages` | No | Number of pages to fetch, 1-200 (default: 1). The first page returns about 20 posts and later pages about 10; you are billed per page returned. |
+| `sort_by` | No | Sort order: `most_recent` or `relevance` (default: `relevance`) |
 | `get_sentiment` | No | Set to `true` to add AI emotion analysis (Plutchik's Wheel) to each result. Adds +$0.001 per page to the cost. Returns emotion scores, dominant emotion, intensity, and polarity. |
 
 ## Response Fields
