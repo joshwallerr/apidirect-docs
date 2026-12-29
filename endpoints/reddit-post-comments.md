@@ -43,6 +43,7 @@ Each page counts as one request. Free pages count toward the first band. Only pa
 | `comments[].parent_id` | string | ID of the parent comment, or the post ID for a top-level comment |
 | `comments[].text` | string | Comment text (Markdown) |
 | `comments[].author` | string | Commenter's Reddit username (`[deleted]` for a deleted account) |
+| `comments[].user_id` | string/null | Author's Reddit ID without the `t2_` prefix, or `null` if unavailable |
 | `comments[].author_url` | string | Link to the commenter's profile (empty for a deleted account) |
 | `comments[].upvotes` | integer | Net upvotes |
 | `comments[].date` | string | Publication date and time (UTC) |
@@ -101,6 +102,7 @@ print(response.json())
       "parent_id": "pdo3akk",
       "text": "It’s slightly different (worse) than that because incorporating AI properly can both speed you up -and- give a better final product. Whereas for the artist t...",
       "author": "SirPitchalot",
+      "user_id": "5ya7va27",
       "author_url": "https://www.reddit.com/user/SirPitchalot",
       "upvotes": 104,
       "date": "2026-10-03 19:38:31",

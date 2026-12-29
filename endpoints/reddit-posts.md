@@ -43,6 +43,7 @@ Free requests count toward the first band. Only requests above each threshold ge
 | `posts[].url` | string | Direct link to the post |
 | `posts[].date` | string | Publication date and time (UTC) |
 | `posts[].author` | string | Author's Reddit username (`[deleted]` for a deleted account) |
+| `posts[].user_id` | string/null | Author's Reddit ID without the `t2_` prefix, or `null` if unavailable |
 | `posts[].author_url` | string | Link to the author's profile (empty for a deleted account) |
 | `posts[].source` | string | `"Reddit"` |
 | `posts[].domain` | string | `"reddit.com"` |
@@ -108,6 +109,7 @@ print(response.json())
       "url": "https://www.reddit.com/r/Vaporwave/comments/1x8r41q/trauma_based_programming/",
       "date": "2026-10-18 01:48:31",
       "author": "planomania-",
+      "user_id": "qszxv",
       "author_url": "https://www.reddit.com/user/planomania-",
       "source": "Reddit",
       "domain": "reddit.com",
