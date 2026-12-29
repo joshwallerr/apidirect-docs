@@ -63,4 +63,4 @@ for post in data["posts"]:
 
 - Learn about [Authentication](/docs/authentication) and managing API keys
 - Understand the [Response Format](/docs/response-format) shared across all endpoints
-- Browse the full [endpoint reference](/docs/linkedin-posts)
+- Browse the full [endpoint reference](/endpoints)

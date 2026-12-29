@@ -63,7 +63,7 @@ Many endpoints include additional fields beyond the core set above. Common examp
 | `reactions_count` | Number of reactions (Facebook) |
 | `cursor` | Pagination cursor for next page (Facebook, Twitter) |
 
-Each endpoint's documentation page includes the full list of fields returned. See the [endpoint docs](/docs/linkedin-posts) for complete response schemas.
+Each endpoint's documentation page includes the full list of fields returned. Browse the [endpoint directory](/endpoints) for complete response schemas.
 
 ## Full Example
 

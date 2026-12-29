@@ -4,7 +4,7 @@ Pay per request or page in USD. There are no monthly fees or minimum commitments
 
 ## Free tier
 
-The monthly allowance is **50 free requests per endpoint**, or **20** for Places Search, Place Reviews and Place Photos. Each [billable page](/docs/pagination#billing-note) counts as one request. No card is required to start.
+The monthly allowance is **50 free requests per endpoint**, or **20** for Places Search, Place Reviews, Place Photos, Pinterest Pin Search and Pinterest Board Pins. Each [billable page](/docs/pagination#billing-note) counts as one request. No card is required to start.
 
 ## Volume pricing
 
@@ -12,7 +12,7 @@ Most endpoints have monthly volume bands. When you reach the next band, you auto
 
 ## Endpoint pricing
 
-Select a discounted price to see the volume bands for that endpoint.
+Select a discounted price to see the volume bands for that endpoint. [Estimate monthly costs](/calculator).
 
 <div class="linkedin-auth-only hidden" markdown="1">
 
