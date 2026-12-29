@@ -27,7 +27,7 @@ Free requests count toward the first band. Only requests above each threshold ge
 
 | Parameter | Required | Description |
 |-----------|----------|-------------|
-| `url` | Yes | Link to a G2 review (e.g. https://www.g2.com/products/slack/reviews/slack-review-13951763) |
+| `url` | Yes | Link to a G2 review (e.g. https://www.g2.com/products/slack/reviews/slack-review-26776) |
 
 ## Response Fields
 
@@ -81,7 +81,7 @@ Free requests count toward the first band. Only requests above each threshold ge
 ### cURL
 
 ```bash
-curl "https://apidirect.io/v1/g2/review?url=https%3A%2F%2Fwww.g2.com%2Fproducts%2Fslack%2Freviews%2Fslack-review-13951763" \
+curl "https://apidirect.io/v1/g2/review?url=https%3A%2F%2Fwww.g2.com%2Fproducts%2Fslack%2Freviews%2Fslack-review-26776" \
   -H "X-API-Key: YOUR_API_KEY"
 ```
 
@@ -93,7 +93,7 @@ import requests
 response = requests.get(
     "https://apidirect.io/v1/g2/review",
     headers={"X-API-Key": "YOUR_API_KEY"},
-    params={"url": "https://www.g2.com/products/slack/reviews/slack-review-13951763"}
+    params={"url": "https://www.g2.com/products/slack/reviews/slack-review-26776"}
 )
 print(response.json())
 ```
@@ -103,39 +103,41 @@ print(response.json())
 ```json
 {
   "review": {
-    "review_id": 13951763,
-    "review_link": "https://www.g2.com/products/slack/reviews/slack-review-13951763",
-    "title": "Organized Teamwork, but Notifications and Navigation Need Work",
-    "review_text": "I use Slack for team communication and collaboration, and the experience has been great. I like how it keeps communication organized and efficient, with dedicated channels that make it easy to manage projects and keep discussions separate. Quick messaging, easy file sharing, and integrations with other tools save me time and improve productivity. Slack makes teamwork smoother, faster, and more efficient. The initial setup was easy and straightforward; creating channels and inviting team members…",
-    "rating": 3.0,
-    "review_date": "2026-11-02",
-    "published_date": "2026-11-02",
+    "review_id": 26776,
+    "review_link": "https://www.g2.com/products/slack/reviews/slack-review-26776",
+    "title": "The Best Team Chat App",
+    "review_text": "Slack pulls together the features that you want and need, rarely missing the mark. It gives your team a rich platform on which to communicate, while still allowing for segmentation and interaction on the fly. Mobile versions are polished and highly functional.\n\nSlack's only weakness is in its number of integrations. This issue will solve itself in time.\n\nFind out the specific need your have and the integrations you want. This will help you determine which solution is really best for you.\n\nSlack allows for team collaboration and chat. Not only can it be used for pure business, but also as a means of allowing your team to interact and have fun.",
+    "rating": 5.0,
+    "review_date": "2014-09-22",
+    "published_date": "2014-09-22",
     "updated_date": null,
     "submitted_date": null,
     "submitted_datetime_utc": null,
     "modified_datetime_utc": null,
     "answers": [
       {
-        "answer": "I use Slack for team communication and collaboration, and the experience has been great. I like how it keeps communication organized and efficient, with dedicated channels that make it easy to manage projects and keep discussions separate. Quick messaging, easy file sharing, and integrations with other tools save me time and improve productivity. Slack makes teamwork smoother, faster, and more efficient. The initial setup was easy and straightforward; creating channels and inviting team members didn’t take much time.",
+        "answer": "Slack pulls together the features that you want and need, rarely missing the mark. It gives your team a rich platform on which to communicate, while still allowing for segmentation and interaction on the fly. Mobile versions are polished and highly functional.",
         "question": "What do you like best about Slack?"
       },
       {
-        "answer": "I sometimes find the number of notifications and channels a little overwhelming. Too many notifications can distract me from important tasks, and it can be difficult to find the right conversation quickly. I think a simpler interface would make daily use smoother, especially for new users.",
+        "answer": "Slack's only weakness is in its number of integrations. This issue will solve itself in time.",
         "question": "What do you dislike about Slack?"
       }
     ],
-    "likes": "I use Slack for team communication and collaboration, and the experience has been great. I like how it keeps communication organized and efficient, with dedicated channels that make it easy to manage projects and keep discussions separate. Quick messaging, easy file sharing, and integrations with other tools save me time and improve productivity. Slack makes teamwork smoother, faster, and more efficient. The initial setup was easy and straightforward; creating channels and inviting team members didn’t take much time.",
-    "dislikes": "I sometimes find the number of notifications and channels a little overwhelming. Too many notifications can distract me from important tasks, and it can be difficult to find the right conversation quickly. I think a simpler interface would make daily use smoother, especially for new users.",
-    "problems_solved": "I use Slack's channels to manage different projects and discussions. File sharing and integrations save me time and improve productivity, making teamwork smoother, faster, and more efficient.",
+    "likes": "Slack pulls together the features that you want and need, rarely missing the mark. It gives your team a rich platform on which to communicate, while still allowing for segmentation and interaction on the fly. Mobile versions are polished and highly functional.",
+    "dislikes": "Slack's only weakness is in its number of integrations. This issue will solve itself in time.",
+    "problems_solved": "Slack allows for team collaboration and chat. Not only can it be used for pure business, but also as a means of allowing your team to interact and have fun.",
     "ai_summary": null,
-    "author_name": "Paras H.",
-    "author_id": 10279349,
-    "author_link": "https://www.g2.com/users/3d19d736-3faa-49a9-afe7-6774e2073d50",
-    "author_avatar": "https://lh3.googleusercontent.com/a/ACg8ocIyf62iypIBd8xkEhq5FIVtOF0p9uWsp-nF7N3ZDHthFFB3E0c=s96-c",
-    "author_job_title": null,
-    "author_industry": null,
+    "author_name": "Gavin M.",
+    "author_id": 21517,
+    "author_link": "https://www.g2.com/users/6d84d22e-ac52-44a9-a925-e86f0b48760f",
+    "author_avatar": "https://images.g2crowd.com/uploads/avatar/image/116346/thumb_square_3e7770f53201639fbec2c269c5f0870e.jpeg",
+    "author_job_title": "Senior Product Owner / Head of Product",
+    "author_industry": "Information Technology and Services",
     "author_company_size": "Small-Business (50 or fewer emp.)",
     "author_details": [
+      "Senior Product Owner / Head of Product",
+      "Information Technology and Services",
       "Small-Business (50 or fewer emp.)"
     ],
     "is_anonymous": false,
@@ -152,7 +154,7 @@ print(response.json())
     "product_name": "Slack",
     "seller_id": 469,
     "rating_scale": 5,
-    "rating_printed": "3/5"
+    "rating_printed": "5/5"
   }
 }
 ```
