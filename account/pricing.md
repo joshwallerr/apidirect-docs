@@ -29,6 +29,8 @@ Select a discounted price to see the volume bands for that endpoint. [Estimate m
 | Search Companies | Request | $0.006 | $0.006 |
 | Search Jobs | Request | $0.006 | $0.006 |
 | Job Details | Request | $0.002 | $0.002 |
+| Ad Library Search | Page | $0.0075 | [$0.003](/docs/linkedin-ads#volume-pricing) |
+| Ad Details | Request | $0.0075 | [$0.003](/docs/linkedin-ad#volume-pricing) |
 
 </div>
 
@@ -74,6 +76,9 @@ Select a discounted price to see the volume bands for that endpoint. [Estimate m
 | Ad Variations | Page | $0.004 | [$0.001](/docs/facebook-ad-variations#volume-pricing) |
 | Advertiser Search | Request | $0.004 | [$0.001](/docs/facebook-advertisers#volume-pricing) |
 | Advertiser Targeting | Request | $0.004 | [$0.001](/docs/facebook-advertiser-targeting#volume-pricing) |
+| Marketplace Search | Page | $0.0075 | [$0.003](/docs/facebook-marketplace-listings#volume-pricing) |
+| Marketplace Category Listings | Page | $0.0075 | [$0.003](/docs/facebook-marketplace-category#volume-pricing) |
+| Marketplace Listing Details | Request | $0.0075 | [$0.003](/docs/facebook-marketplace-listing#volume-pricing) |
 
 <h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=instagram.com&sz=32" alt="Instagram" width="16" height="16"> Instagram</h3>
 
@@ -170,6 +175,8 @@ Select a discounted price to see the volume bands for that endpoint. [Estimate m
 | Music Videos | Page | $0.003 | [$0.00085](/docs/tiktok-music-videos#volume-pricing) |
 | Playlist Details | Request | $0.003 | [$0.00085](/docs/tiktok-playlist#volume-pricing) |
 | Playlist Videos | Page | $0.003 | [$0.00085](/docs/tiktok-playlist-videos#volume-pricing) |
+| Top Ads Search | Page | $0.005 | [$0.002](/docs/tiktok-ads#volume-pricing) |
+| Ad Details | Request | $0.005 | [$0.002](/docs/tiktok-ad#volume-pricing) |
 
 <h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=reddit.com&sz=32" alt="Reddit" width="16" height="16"> Reddit</h3>
 
@@ -199,6 +206,11 @@ Select a discounted price to see the volume bands for that endpoint. [Estimate m
 | Channel Details | Request | $0.002 | $0.002 |
 | Video Details | Request | $0.002 | $0.002 |
 | Video Comments | Page | $0.005 | [$0.001](/docs/youtube-comments#volume-pricing) |
+| Channel Videos | Page | $0.005 | [$0.002](/docs/youtube-channel-videos#volume-pricing) |
+| Channel Shorts | Page | $0.004 | [$0.001](/docs/youtube-channel-shorts#volume-pricing) |
+| Playlist Videos | Page | $0.004 | [$0.001](/docs/youtube-playlist-videos#volume-pricing) |
+| Related Videos | Request | $0.004 | [$0.001](/docs/youtube-video-related#volume-pricing) |
+| Video Transcript | Request | $0.004 | [$0.001](/docs/youtube-video-transcript#volume-pricing) |
 
 <h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=google.com&sz=32" alt="Google" width="16" height="16"> Google</h3>
 
@@ -208,6 +220,11 @@ Select a discounted price to see the volume bands for that endpoint. [Estimate m
 | AI Mode | Request | $0.005 | [$0.002](/docs/google-ai-mode#volume-pricing) |
 | News Articles | Request | $0.008 | [$0.0015](/docs/news-articles#volume-pricing) |
 | Forum Posts | Request | $0.008 | [$0.002](/docs/forum-posts#volume-pricing) |
+| Image Search | Request | $0.004 | [$0.001](/docs/web-images#volume-pricing) |
+| Short Video Search | Page | $0.004 | [$0.001](/docs/web-shorts#volume-pricing) |
+| Shopping Search | Request | $0.004 | [$0.001](/docs/web-shopping#volume-pricing) |
+| Autocomplete | Request | $0.004 | [$0.001](/docs/web-autocomplete#volume-pricing) |
+| AI Overview | Request | $0.004 | [$0.001](/docs/web-ai-overview#volume-pricing) |
 
 <h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=maps.google.com&sz=32" alt="Google Places" width="16" height="16"> Google Places</h3>
 
@@ -496,6 +513,330 @@ Select a discounted price to see the volume bands for that endpoint. [Estimate m
 | Publication Articles | Page | $0.004 | [$0.001](/docs/medium-publication-articles#volume-pricing) |
 | Tag Articles | Page | $0.004 | [$0.001](/docs/medium-tag-articles#volume-pricing) |
 | List Details | Page | $0.004 | [$0.001](/docs/medium-list#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=airbnb.com&sz=32" alt="Airbnb" width="16" height="16"> Airbnb</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Listing Search | Page | $0.005 | [$0.002](/docs/airbnb-listings#volume-pricing) |
+| Listing Details | Request | $0.0075 | [$0.003](/docs/airbnb-listing#volume-pricing) |
+| Listing Reviews | Page | $0.004 | [$0.001](/docs/airbnb-listing-reviews#volume-pricing) |
+| Listing Calendar | Request | $0.005 | [$0.002](/docs/airbnb-listing-calendar#volume-pricing) |
+| Listing Host | Request | $0.004 | [$0.001](/docs/airbnb-listing-host#volume-pricing) |
+| Location Autocomplete | Request | $0.004 | [$0.001](/docs/airbnb-autocomplete#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=aliexpress.com&sz=32" alt="AliExpress" width="16" height="16"> AliExpress</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Product Search | Request | $0.004 | [$0.001](/docs/aliexpress-products#volume-pricing) |
+| Product Details | Request | $0.005 | [$0.002](/docs/aliexpress-product#volume-pricing) |
+| Product Reviews | Page | $0.004 | [$0.001](/docs/aliexpress-product-reviews#volume-pricing) |
+| Product Description | Request | $0.004 | [$0.001](/docs/aliexpress-product-description#volume-pricing) |
+| Product Shipping | Request | $0.004 | [$0.001](/docs/aliexpress-product-shipping#volume-pricing) |
+| Similar Products | Page | $0.004 | [$0.001](/docs/aliexpress-product-similar#volume-pricing) |
+| Store Details | Request | $0.004 | [$0.001](/docs/aliexpress-store#volume-pricing) |
+| Deals | Request | $0.004 | [$0.001](/docs/aliexpress-deals#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=ashbyhq.com&sz=32" alt="Ashby" width="16" height="16"> Ashby</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Company Jobs | Request | $0.004 | [$0.001](/docs/ashby-company-jobs#volume-pricing) |
+| Job Details | Request | $0.004 | [$0.001](/docs/ashby-job#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=bing.com&sz=32" alt="Bing" width="16" height="16"> Bing</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Web Search | Request | $0.004 | [$0.001](/docs/bing-search#volume-pricing) |
+| Image Search | Page | $0.004 | [$0.001](/docs/bing-images#volume-pricing) |
+| Video Search | Page | $0.004 | [$0.001](/docs/bing-videos#volume-pricing) |
+| News Search | Page | $0.004 | [$0.001](/docs/bing-news#volume-pricing) |
+| Shopping Search | Request | $0.004 | [$0.001](/docs/bing-shopping#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=booking.com&sz=32" alt="Booking.com" width="16" height="16"> Booking.com</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Hotel Search | Request | $0.005 | [$0.002](/docs/booking-hotels#volume-pricing) |
+| Hotel Details | Request | $0.0075 | [$0.003](/docs/booking-hotel#volume-pricing) |
+| Hotel Reviews | Page | $0.004 | [$0.001](/docs/booking-hotel-reviews#volume-pricing) |
+| Hotel Availability | Request | $0.005 | [$0.002](/docs/booking-hotel-availability#volume-pricing) |
+| Destination Search | Request | $0.004 | [$0.001](/docs/booking-destinations#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=chatgpt.com&sz=32" alt="ChatGPT" width="16" height="16"> ChatGPT</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Answer | Request | $0.015 | [$0.007](/docs/chatgpt-answer#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=copilot.microsoft.com&sz=32" alt="Copilot" width="16" height="16"> Copilot</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Answer | Request | $0.015 | [$0.007](/docs/copilot-answer#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=douyin.com&sz=32" alt="Douyin" width="16" height="16"> Douyin</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Video Search | Page | $0.0375 | [$0.015](/docs/douyin-videos#volume-pricing) |
+| User Search | Page | $0.005 | [$0.002](/docs/douyin-users#volume-pricing) |
+| Video Details | Request | $0.005 | [$0.002](/docs/douyin-video#volume-pricing) |
+| Video Comments | Page | $0.005 | [$0.002](/docs/douyin-video-comments#volume-pricing) |
+| Comment Replies | Page | $0.005 | [$0.002](/docs/douyin-comment-replies#volume-pricing) |
+| Related Videos | Request | $0.005 | [$0.002](/docs/douyin-video-related#volume-pricing) |
+| User Profile | Request | $0.005 | [$0.002](/docs/douyin-user#volume-pricing) |
+| User Videos | Page | $0.005 | [$0.002](/docs/douyin-user-videos#volume-pricing) |
+| Trending Searches | Request | $0.005 | [$0.002](/docs/douyin-trending#volume-pricing) |
+| Hashtag Details | Request | $0.005 | [$0.002](/docs/douyin-hashtag#volume-pricing) |
+| Music Details | Request | $0.005 | [$0.002](/docs/douyin-music#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=ebay.com&sz=32" alt="eBay" width="16" height="16"> eBay</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Item Search | Request | $0.004 | [$0.001](/docs/ebay-items#volume-pricing) |
+| Item Details | Request | $0.005 | [$0.002](/docs/ebay-item#volume-pricing) |
+| Sold Item Details | Request | $0.0075 | [$0.003](/docs/ebay-item-sold#volume-pricing) |
+| Seller Profile | Request | $0.0075 | [$0.003](/docs/ebay-seller#volume-pricing) |
+| Seller Items | Page | $0.005 | [$0.002](/docs/ebay-seller-items#volume-pricing) |
+| Seller Sales | Page | $0.0075 | [$0.003](/docs/ebay-seller-sold#volume-pricing) |
+| Daily Deals | Request | $0.004 | [$0.001](/docs/ebay-deals#volume-pricing) |
+| Categories | Request | $0.004 | [$0.001](/docs/ebay-categories#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=etsy.com&sz=32" alt="Etsy" width="16" height="16"> Etsy</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Listing Search | Page | $0.005 | [$0.002](/docs/etsy-listings#volume-pricing) |
+| Listing Details | Request | $0.005 | [$0.002](/docs/etsy-listing#volume-pricing) |
+| Listing Reviews | Page | $0.004 | [$0.001](/docs/etsy-listing-reviews#volume-pricing) |
+| Shop Details | Request | $0.005 | [$0.002](/docs/etsy-shop#volume-pricing) |
+| Shop Listings | Page | $0.004 | [$0.001](/docs/etsy-shop-listings#volume-pricing) |
+| Shop Reviews | Page | $0.004 | [$0.001](/docs/etsy-shop-reviews#volume-pricing) |
+| Category Listings | Page | $0.004 | [$0.001](/docs/etsy-category-listings#volume-pricing) |
+| Search Suggestions | Request | $0.004 | [$0.001](/docs/etsy-autocomplete#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=gemini.google.com&sz=32" alt="Gemini" width="16" height="16"> Gemini</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Answer | Request | $0.015 | [$0.007](/docs/gemini-answer#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=google.com&sz=32" alt="Google Ads Transparency" width="16" height="16"> Google Ads Transparency</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Advertiser Search | Page | $0.004 | [$0.001](/docs/googleads-advertisers#volume-pricing) |
+| Advertiser Autocomplete | Request | $0.004 | [$0.001](/docs/googleads-autocomplete#volume-pricing) |
+| Advertiser Details | Request | $0.004 | [$0.001](/docs/googleads-advertiser#volume-pricing) |
+| Advertiser Ads | Page | $0.005 | [$0.002](/docs/googleads-ads#volume-pricing) |
+| Political Ads | Page | $0.005 | [$0.002](/docs/googleads-ads-political#volume-pricing) |
+| Ad Details | Request | $0.004 | [$0.001](/docs/googleads-ad#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=trends.google.com&sz=32" alt="Google Trends" width="16" height="16"> Google Trends</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Interest Over Time | Request | $0.004 | [$0.001](/docs/googletrends-interest#volume-pricing) |
+| Interest by Region | Request | $0.004 | [$0.001](/docs/googletrends-regions#volume-pricing) |
+| Related Queries | Request | $0.004 | [$0.001](/docs/googletrends-related-queries#volume-pricing) |
+| Trending Now | Request | $0.004 | [$0.001](/docs/googletrends-trending#volume-pricing) |
+| Realtime Trending | Request | $0.005 | [$0.002](/docs/googletrends-trending-realtime#volume-pricing) |
+| Autocomplete | Request | $0.004 | [$0.001](/docs/googletrends-autocomplete#volume-pricing) |
+| Categories | Request | $0.004 | [$0.001](/docs/googletrends-categories#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=greenhouse.com&sz=32" alt="Greenhouse" width="16" height="16"> Greenhouse</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Company Jobs | Request | $0.004 | [$0.001](/docs/greenhouse-company-jobs#volume-pricing) |
+| Job Details | Request | $0.004 | [$0.001](/docs/greenhouse-job#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=lever.co&sz=32" alt="Lever" width="16" height="16"> Lever</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Company Jobs | Request | $0.004 | [$0.001](/docs/lever-company-jobs#volume-pricing) |
+| Job Details | Request | $0.004 | [$0.001](/docs/lever-job#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=naukri.com&sz=32" alt="Naukri" width="16" height="16"> Naukri</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Job Search | Request | $0.004 | [$0.001](/docs/naukri-jobs#volume-pricing) |
+| Job Details | Request | $0.004 | [$0.001](/docs/naukri-job#volume-pricing) |
+| Similar Jobs | Request | $0.004 | [$0.001](/docs/naukri-job-similar#volume-pricing) |
+| Company Details | Request | $0.004 | [$0.001](/docs/naukri-company#volume-pricing) |
+| Company Jobs | Page | $0.004 | [$0.001](/docs/naukri-company-jobs#volume-pricing) |
+| Search Filters | Request | $0.004 | [$0.001](/docs/naukri-filters#volume-pricing) |
+| Autocomplete | Request | $0.004 | [$0.001](/docs/naukri-autocomplete#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=shopify.com&sz=32" alt="Shopify" width="16" height="16"> Shopify</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Store Details | Request | $0.004 | [$0.001](/docs/shopify-store#volume-pricing) |
+| Store Products | Page | $0.004 | [$0.001](/docs/shopify-store-products#volume-pricing) |
+| Product Details | Request | $0.004 | [$0.001](/docs/shopify-store-product#volume-pricing) |
+| Product Recommendations | Request | $0.004 | [$0.001](/docs/shopify-store-product-recommendations#volume-pricing) |
+| Store Collections | Page | $0.004 | [$0.001](/docs/shopify-store-collections#volume-pricing) |
+| Collection Details | Request | $0.004 | [$0.001](/docs/shopify-store-collection#volume-pricing) |
+| Collection Products | Page | $0.004 | [$0.001](/docs/shopify-store-collection-products#volume-pricing) |
+| Store Search | Request | $0.004 | [$0.001](/docs/shopify-store-search#volume-pricing) |
+| Store Pages | Page | $0.004 | [$0.001](/docs/shopify-store-pages#volume-pricing) |
+| Store Contacts | Request | $0.005 | [$0.002](/docs/shopify-store-contacts#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=similarweb.com&sz=32" alt="Similarweb" width="16" height="16"> Similarweb</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Website Traffic | Request | $0.004 | [$0.001](/docs/similarweb-website#volume-pricing) |
+| Website Competitors | Request | $0.0075 | [$0.003](/docs/similarweb-website-competitors#volume-pricing) |
+| Similar Websites | Request | $0.004 | [$0.001](/docs/similarweb-website-similar#volume-pricing) |
+| Website AI Traffic | Request | $0.0075 | [$0.003](/docs/similarweb-website-ai-traffic#volume-pricing) |
+| Company Details | Request | $0.0075 | [$0.003](/docs/similarweb-company#volume-pricing) |
+| Top Websites | Request | $0.004 | [$0.001](/docs/similarweb-top-websites#volume-pricing) |
+| Trending Websites | Request | $0.004 | [$0.001](/docs/similarweb-trending-websites#volume-pricing) |
+| Website Categories | Request | $0.0075 | [$0.003](/docs/similarweb-categories#volume-pricing) |
+| Search | Request | $0.005 | [$0.002](/docs/similarweb-search#volume-pricing) |
+| Autocomplete | Request | $0.004 | [$0.001](/docs/similarweb-autocomplete#volume-pricing) |
+| App Details | Request | $0.0075 | [$0.003](/docs/similarweb-app#volume-pricing) |
+| Top Apps | Request | $0.004 | [$0.001](/docs/similarweb-top-apps#volume-pricing) |
+| Trending Apps | Request | $0.004 | [$0.001](/docs/similarweb-trending-apps#volume-pricing) |
+| App Categories | Request | $0.004 | [$0.001](/docs/similarweb-app-categories#volume-pricing) |
+| Technology Details | Request | $0.0075 | [$0.003](/docs/similarweb-technology#volume-pricing) |
+| Browser Market Share | Request | $0.004 | [$0.001](/docs/similarweb-browser-share#volume-pricing) |
+| Device Market Share | Request | $0.004 | [$0.001](/docs/similarweb-device-share#volume-pricing) |
+| Amazon Top Brands | Request | $0.0075 | [$0.003](/docs/similarweb-amazon-top-brands#volume-pricing) |
+| Amazon Categories | Request | $0.0075 | [$0.003](/docs/similarweb-amazon-categories#volume-pricing) |
+| SERP Volatility | Request | $0.0075 | [$0.003](/docs/similarweb-serp-volatility#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=shop.tiktok.com&sz=32" alt="TikTok Shop" width="16" height="16"> TikTok Shop</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Product Search | Page | $0.005 | [$0.002](/docs/tiktokshop-products#volume-pricing) |
+| Product Details | Request | $0.005 | [$0.002](/docs/tiktokshop-product#volume-pricing) |
+| Bulk Product Details | Request | $0.004 | [$0.001](/docs/tiktokshop-products-bulk#volume-pricing) |
+| Product Reviews | Page | $0.0075 | [$0.003](/docs/tiktokshop-product-reviews#volume-pricing) |
+| Related Products | Request | $0.005 | [$0.002](/docs/tiktokshop-product-related#volume-pricing) |
+| Categories | Request | $0.004 | [$0.001](/docs/tiktokshop-categories#volume-pricing) |
+| Category Products | Page | $0.004 | [$0.001](/docs/tiktokshop-category-products#volume-pricing) |
+| Seller Search | Request | $0.004 | [$0.001](/docs/tiktokshop-sellers#volume-pricing) |
+| Seller Profile | Request | $0.004 | [$0.001](/docs/tiktokshop-seller#volume-pricing) |
+| Seller Products | Page | $0.004 | [$0.001](/docs/tiktokshop-seller-products#volume-pricing) |
+| Best Sellers | Request | $0.005 | [$0.002](/docs/tiktokshop-best-sellers#volume-pricing) |
+| Deals | Request | $0.005 | [$0.002](/docs/tiktokshop-deals#volume-pricing) |
+| Flash Sales | Page | $0.005 | [$0.002](/docs/tiktokshop-flash-sales#volume-pricing) |
+| Recommended Products | Request | $0.0075 | [$0.003](/docs/tiktokshop-recommended#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=tripadvisor.com&sz=32" alt="Tripadvisor" width="16" height="16"> Tripadvisor</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Location Search | Request | $0.012 | [$0.005](/docs/tripadvisor-locations#volume-pricing) |
+| Hotel Search | Request | $0.012 | [$0.005](/docs/tripadvisor-hotels#volume-pricing) |
+| Restaurant Search | Request | $0.012 | [$0.005](/docs/tripadvisor-restaurants#volume-pricing) |
+| Attraction Search | Request | $0.012 | [$0.005](/docs/tripadvisor-attractions#volume-pricing) |
+| Location Details | Request | $0.012 | [$0.005](/docs/tripadvisor-location#volume-pricing) |
+| Location Photos | Page | $0.012 | [$0.005](/docs/tripadvisor-location-photos#volume-pricing) |
+| Location Reviews | Page | $0.012 | [$0.005](/docs/tripadvisor-location-reviews#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=upwork.com&sz=32" alt="Upwork" width="16" height="16"> Upwork</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Job Search | Page | $0.004 | [$0.001](/docs/upwork-jobs#volume-pricing) |
+| Job Details | Request | $0.004 | [$0.001](/docs/upwork-job#volume-pricing) |
+| Search Filters | Request | $0.004 | [$0.001](/docs/upwork-filters#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=walmart.com&sz=32" alt="Walmart" width="16" height="16"> Walmart</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Product Search | Request | $0.005 | [$0.002](/docs/walmart-products#volume-pricing) |
+| Product Details | Request | $0.005 | [$0.002](/docs/walmart-product#volume-pricing) |
+| Product Reviews | Page | $0.005 | [$0.002](/docs/walmart-product-reviews#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=example.com&sz=32" alt="Websites" width="16" height="16"> Websites</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Page Content | Request | $0.004 | [$0.001](/docs/website-content#volume-pricing) |
+| Bulk Page Content | Request | $0.004 | [$0.001](/docs/website-content-bulk#volume-pricing) |
+| Crawl | Request | $0.004 | [$0.001](/docs/website-crawl#volume-pricing) |
+| URLs | Request | $0.005 | [$0.002](/docs/website-urls#volume-pricing) |
+| Structured Data | Request | $0.005 | [$0.002](/docs/website-structured-data#volume-pricing) |
+| Contact Details | Request | $0.0125 | [$0.005](/docs/website-contacts#volume-pricing) |
+| Tech Stack | Request | $0.004 | [$0.001](/docs/website-tech-stack#volume-pricing) |
+| Domain Report | Request | $0.0075 | [$0.003](/docs/website-report#volume-pricing) |
+| WHOIS | Request | $0.004 | [$0.001](/docs/website-whois#volume-pricing) |
+| DNS Records | Request | $0.004 | [$0.001](/docs/website-dns#volume-pricing) |
+| Reverse DNS | Request | $0.004 | [$0.001](/docs/website-reverse-dns#volume-pricing) |
+| Hosting Details | Request | $0.004 | [$0.001](/docs/website-hosting#volume-pricing) |
+| DNSSEC Status | Request | $0.004 | [$0.001](/docs/website-dnssec#volume-pricing) |
+| SSL Certificates | Request | $0.004 | [$0.001](/docs/website-ssl-certificates#volume-pricing) |
+| Subdomains | Request | $0.004 | [$0.001](/docs/website-subdomains#volume-pricing) |
+| Domain Availability | Request | $0.004 | [$0.001](/docs/website-availability#volume-pricing) |
+| Top-Level Domains | Request | $0.004 | [$0.001](/docs/website-tlds#volume-pricing) |
+| TLD Details | Request | $0.004 | [$0.001](/docs/website-tld#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=workable.com&sz=32" alt="Workable" width="16" height="16"> Workable</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Job Search | Page | $0.004 | [$0.001](/docs/workable-jobs#volume-pricing) |
+| Company Jobs | Request | $0.004 | [$0.001](/docs/workable-company-jobs#volume-pricing) |
+| Job Details | Request | $0.004 | [$0.001](/docs/workable-job#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=workday.com&sz=32" alt="Workday" width="16" height="16"> Workday</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Company Directory | Request | $0.004 | [$0.001](/docs/workday-companies#volume-pricing) |
+| Career Site Lookup | Request | $0.004 | [$0.001](/docs/workday-company-lookup#volume-pricing) |
+| Company Details | Request | $0.0075 | [$0.003](/docs/workday-company#volume-pricing) |
+| Company Jobs | Page | $0.005 | [$0.002](/docs/workday-company-jobs#volume-pricing) |
+| Company Job Filters | Request | $0.005 | [$0.002](/docs/workday-company-filters#volume-pricing) |
+| Job Details | Request | $0.004 | [$0.001](/docs/workday-job#volume-pricing) |
+| Similar Jobs | Request | $0.004 | [$0.001](/docs/workday-job-similar#volume-pricing) |
+| Countries | Request | $0.004 | [$0.001](/docs/workday-countries#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=rednote.com&sz=32" alt="Xiaohongshu" width="16" height="16"> Xiaohongshu</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| User Search | Page | $0.017 | [$0.007](/docs/xiaohongshu-users#volume-pricing) |
+| Note Details | Request | $0.017 | [$0.007](/docs/xiaohongshu-note#volume-pricing) |
+| Note Comments | Page | $0.017 | [$0.007](/docs/xiaohongshu-note-comments#volume-pricing) |
+| User Profile | Request | $0.017 | [$0.007](/docs/xiaohongshu-user#volume-pricing) |
+| User Followers | Page | $0.017 | [$0.007](/docs/xiaohongshu-user-followers#volume-pricing) |
+| User Following | Page | $0.017 | [$0.007](/docs/xiaohongshu-user-following#volume-pricing) |
+| Trending Notes | Page | $0.017 | [$0.007](/docs/xiaohongshu-trending#volume-pricing) |
+| Trending Searches | Request | $0.017 | [$0.007](/docs/xiaohongshu-trending-searches#volume-pricing) |
+| Search Suggestions | Request | $0.017 | [$0.007](/docs/xiaohongshu-autocomplete#volume-pricing) |
+
+<h3 class="flex gap-x-2 items-center"><img src="https://www.google.com/s2/favicons?domain=zillow.com&sz=32" alt="Zillow" width="16" height="16"> Zillow</h3>
+
+| Endpoint | Billed per | Base price | Lowest price |
+|---|---|---|---|
+| Property Search | Page | $0.005 | [$0.002](/docs/zillow-properties#volume-pricing) |
+| Map Area Search | Page | $0.005 | [$0.002](/docs/zillow-properties-by-coordinates#volume-pricing) |
+| Search by URL | Page | $0.005 | [$0.002](/docs/zillow-properties-by-url#volume-pricing) |
+| New Listings | Request | $0.01 | [$0.004](/docs/zillow-properties-new#volume-pricing) |
+| Property Details | Request | $0.0075 | [$0.003](/docs/zillow-property#volume-pricing) |
+| Bulk Property Details | Request | $0.0075 | [$0.003](/docs/zillow-properties-bulk#volume-pricing) |
+| Comparable Homes | Request | $0.005 | [$0.002](/docs/zillow-property-comps#volume-pricing) |
+| Listing Agent | Request | $0.005 | [$0.002](/docs/zillow-property-agent#volume-pricing) |
+| Walk and Transit Scores | Request | $0.004 | [$0.001](/docs/zillow-property-scores#volume-pricing) |
+| Home Value History | Request | $0.004 | [$0.001](/docs/zillow-property-value-history#volume-pricing) |
+| Agent Search | Request | $0.005 | [$0.002](/docs/zillow-agents#volume-pricing) |
+| Agent Profile | Request | $0.0075 | [$0.003](/docs/zillow-agent#volume-pricing) |
+| Market Trends | Request | $0.005 | [$0.002](/docs/zillow-market#volume-pricing) |
+| Location Autocomplete | Request | $0.004 | [$0.001](/docs/zillow-autocomplete#volume-pricing) |
 
 ## How billing works
 

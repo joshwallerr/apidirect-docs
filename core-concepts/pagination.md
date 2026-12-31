@@ -6,7 +6,7 @@ API Direct endpoints support pagination to retrieve multiple pages of results. T
 
 Some endpoints use a `page` parameter where you request one page at a time. Each request returns a single page of results.
 
-**Endpoints using `page`:** LinkedIn Posts, Reddit Posts, Forum Posts, Amazon, Trustpilot Company Search, Category Companies and User Profile, Substack Search Posts, Search Users, Search Publications and Category Publications, G2 Product Search, Category Products, Seller Search and Seller Details, Crunchbase News, App Store New Apps and Sitemap, Capterra Category Products and Sitemap, Product Hunt Posts, Product Search, User Search, User Profile, Topics, Topic Posts, Categories, Category Products, Collections and Discussions
+**Endpoints using `page`:** LinkedIn Posts, Reddit Posts, Forum Posts, Amazon, Trustpilot Company Search, Category Companies and User Profile, Substack Search Posts, Search Users, Search Publications and Category Publications, G2 Product Search, Category Products, Seller Search and Seller Details, Crunchbase News, App Store New Apps and Sitemap, Capterra Category Products and Sitemap, Product Hunt Posts, Product Search, User Search, User Profile, Topics, Topic Posts, Categories, Category Products, Collections and Discussions, AliExpress Product Search and Deals, Bing Shopping Search, Booking.com Hotel Search, eBay Item Search, Google Shopping Search, Naukri Job Search, Tripadvisor Location Search, Hotel Search, Restaurant Search and Attraction Search, Walmart Product Search, Workday Company Directory, Zillow New Listings and Agent Search
 
 ```bash
 # Get page 1
@@ -119,6 +119,57 @@ The response includes the number of `pages` fetched:
 | Product Hunt Posts | `page` | 10 |
 | Product Hunt Product Reviews | `pages` | 20 |
 | Medium (all paginated endpoints) | `pages` | 20 |
+| Airbnb Listing Search | `pages` | 14 |
+| Airbnb Listing Reviews | `pages` | 100 |
+| AliExpress Product Search and Deals | `page` | 60 |
+| AliExpress Product Reviews | `pages` | 100 |
+| AliExpress Similar Products | `pages` | 60 |
+| Bing Image Search and News Search | `pages` | 10 |
+| Bing Video Search | `pages` | 4 |
+| Bing Shopping Search | `page` | 5 |
+| Booking.com Hotel Search | `page` | 41 |
+| Booking.com Hotel Reviews | `pages` | 10 |
+| Douyin Video Search | `pages` | 26 |
+| Douyin User Search | `pages` | 10 |
+| Douyin Video Comments, Comment Replies and User Videos | `pages` | 100 |
+| eBay Item Search | `page` | 68 |
+| eBay Seller Items and Seller Sales | `pages` | 100 |
+| Etsy Listing Search | `pages` | 5 |
+| Etsy Listing Reviews, Shop Listings and Shop Reviews | `pages` | 20 |
+| Etsy Category Listings | `pages` | 10 |
+| Facebook Marketplace Search and Marketplace Category Listings | `pages` | 12 |
+| Google Ads Transparency Advertiser Search | `pages` | 20 |
+| Google Ads Transparency Advertiser Ads and Political Ads | `pages` | 100 |
+| Google Short Video Search | `pages` | 10 |
+| Google Shopping Search | `page` | 6 |
+| LinkedIn Ad Library Search | `pages` | 100 |
+| Naukri Job Search | `page` | 100 |
+| Naukri Company Jobs | `pages` | 100 |
+| Shopify (all paginated endpoints) | `pages` | 100 |
+| TikTok Top Ads Search | `pages` | 16 |
+| TikTok Shop Product Search | `pages` | 2 |
+| TikTok Shop Product Reviews and Seller Products | `pages` | 100 |
+| TikTok Shop Category Products and Flash Sales | `pages` | 5 |
+| Tripadvisor Location Search | `page` | 101 |
+| Tripadvisor Hotel Search and Attraction Search | `page` | 100 |
+| Tripadvisor Restaurant Search | `page` | 333 |
+| Tripadvisor Location Photos | `pages` | 20 |
+| Tripadvisor Location Reviews | `pages` | 100 |
+| Upwork Job Search | `pages` | 100 |
+| Walmart Product Search | `page` | 10 |
+| Walmart Product Reviews | `pages` | 3 |
+| Workable Job Search | `pages` | 25 |
+| Workday Company Directory | `page` | 2 |
+| Workday Company Jobs | `pages` | 100 |
+| Xiaohongshu User Search | `pages` | 15 |
+| Xiaohongshu Note Comments and User Following | `pages` | 10 |
+| Xiaohongshu User Followers | `pages` | 16 |
+| Xiaohongshu Trending Notes | `pages` | 2 |
+| YouTube Channel Videos and Playlist Videos | `pages` | 20 |
+| YouTube Channel Shorts | `pages` | 8 |
+| Zillow Property Search, Map Area Search and Search by URL | `pages` | 20 |
+| Zillow New Listings | `page` | 50 |
+| Zillow Agent Search | `page` | 25 |
 
 ## Pattern 3: `limit` Parameter
 
@@ -154,6 +205,12 @@ If results run out early, the following endpoints count **pages fetched**, with 
 - All per-page Reddit endpoints except [Search Comments](/docs/reddit-comments)
 - All per-page TikTok endpoints except [Search Videos](/docs/tiktok-videos) and [Search Users](/docs/tiktok-users)
 - All per-page endpoints on G2, Pinterest, Snapchat, Telegram, Quora, Twitch, Yelp, Glassdoor, Indeed, Crunchbase, Google Play, App Store, Capterra, Product Hunt and Medium
+- All per-page endpoints on Airbnb, AliExpress, Bing, Booking.com, Douyin, eBay, Etsy, Google Ads Transparency, Naukri, Shopify, TikTok Shop, Tripadvisor, Upwork, Walmart, Workable, Workday, Xiaohongshu and Zillow
+- Google [Short Video Search](/docs/web-shorts)
+- LinkedIn [Ad Library Search](/docs/linkedin-ads)
+- YouTube [Channel Videos](/docs/youtube-channel-videos)
+- YouTube [Channel Shorts](/docs/youtube-channel-shorts)
+- YouTube [Playlist Videos](/docs/youtube-playlist-videos)
 
 Other per-page endpoints count **pages requested**. For example, `pages=3` on [Web Search](/docs/web-search) counts as three requests even if fewer results are available.
 

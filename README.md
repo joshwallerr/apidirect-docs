@@ -2,7 +2,7 @@
 
 Official documentation for [API Direct](https://apidirect.io) — a pay-as-you-go social media, web and news API.
 
-Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, Instagram, Threads, Truth Social, TikTok, Reddit, YouTube, Pinterest, Snapchat, Telegram, Quora, Twitch, Medium, Yelp, G2, Capterra, Glassdoor, Indeed, Crunchbase, Product Hunt, Google Play, the App Store, Trustpilot, Amazon, web forums, news, Google Search and Google Maps through a unified REST API.
+Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, Instagram, Threads, Truth Social, TikTok, Reddit, YouTube, Pinterest, Snapchat, Telegram, Quora, Twitch, Medium, Douyin, Xiaohongshu, Yelp, Tripadvisor, Airbnb, Booking.com, Zillow, G2, Capterra, Glassdoor, Indeed, Upwork, Naukri, Greenhouse, Lever, Ashby, Workday, Workable, Crunchbase, Similarweb, Websites, Product Hunt, Google Play, the App Store, Bing, Google Trends, Google Ads Transparency, ChatGPT, Gemini, Copilot, Trustpilot, Amazon, Walmart, eBay, Etsy, AliExpress, Shopify, TikTok Shop, web forums, news, Google Search and Google Maps through a unified REST API.
 
 **Base URL:** `https://apidirect.io`
 
@@ -47,6 +47,8 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | Search Jobs | $0.006/request | [linkedin-jobs.md](endpoints/linkedin-jobs.md) |
 | Job Details | $0.002/request | [linkedin-job.md](endpoints/linkedin-job.md) |
 | Job Location IDs | Reference — free | [linkedin-job-locations.md](endpoints/linkedin-job-locations.md) |
+| Ad Library Search | $0.0075/page | [linkedin-ads.md](endpoints/linkedin-ads.md) |
+| Ad Details | $0.0075/request | [linkedin-ad.md](endpoints/linkedin-ad.md) |
 
 ### Twitter / X
 
@@ -90,6 +92,9 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | Ad Variations | $0.004/page | [facebook-ad-variations.md](endpoints/facebook-ad-variations.md) |
 | Advertiser Search | $0.004/request | [facebook-advertisers.md](endpoints/facebook-advertisers.md) |
 | Advertiser Targeting | $0.004/request | [facebook-advertiser-targeting.md](endpoints/facebook-advertiser-targeting.md) |
+| Marketplace Search | $0.0075/page | [facebook-marketplace-listings.md](endpoints/facebook-marketplace-listings.md) |
+| Marketplace Category Listings | $0.0075/page | [facebook-marketplace-category.md](endpoints/facebook-marketplace-category.md) |
+| Marketplace Listing Details | $0.0075/request | [facebook-marketplace-listing.md](endpoints/facebook-marketplace-listing.md) |
 
 ### Reddit
 
@@ -119,6 +124,11 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | Channel Details | $0.002/request | [youtube-channel-details.md](endpoints/youtube-channel-details.md) |
 | Video Details | $0.002/request | [youtube-video-details.md](endpoints/youtube-video-details.md) |
 | Video Comments | $0.005/page | [youtube-comments.md](endpoints/youtube-comments.md) |
+| Channel Videos | $0.005/page | [youtube-channel-videos.md](endpoints/youtube-channel-videos.md) |
+| Channel Shorts | $0.004/page | [youtube-channel-shorts.md](endpoints/youtube-channel-shorts.md) |
+| Playlist Videos | $0.004/page | [youtube-playlist-videos.md](endpoints/youtube-playlist-videos.md) |
+| Related Videos | $0.004/request | [youtube-video-related.md](endpoints/youtube-video-related.md) |
+| Video Transcript | $0.004/request | [youtube-video-transcript.md](endpoints/youtube-video-transcript.md) |
 
 ### Instagram
 
@@ -216,6 +226,8 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | Music Videos | $0.003/page | [tiktok-music-videos.md](endpoints/tiktok-music-videos.md) |
 | Playlist Details | $0.003/request | [tiktok-playlist.md](endpoints/tiktok-playlist.md) |
 | Playlist Videos | $0.003/page | [tiktok-playlist-videos.md](endpoints/tiktok-playlist-videos.md) |
+| Top Ads Search | $0.005/page | [tiktok-ads.md](endpoints/tiktok-ads.md) |
+| Ad Details | $0.005/request | [tiktok-ad.md](endpoints/tiktok-ad.md) |
 
 ### Amazon
 
@@ -498,6 +510,330 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | Tag Articles | $0.004/page | [medium-tag-articles.md](endpoints/medium-tag-articles.md) |
 | List Details | $0.004/page | [medium-list.md](endpoints/medium-list.md) |
 
+### Airbnb
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Listing Search | $0.005/page | [airbnb-listings.md](endpoints/airbnb-listings.md) |
+| Listing Details | $0.0075/request | [airbnb-listing.md](endpoints/airbnb-listing.md) |
+| Listing Reviews | $0.004/page | [airbnb-listing-reviews.md](endpoints/airbnb-listing-reviews.md) |
+| Listing Calendar | $0.005/request | [airbnb-listing-calendar.md](endpoints/airbnb-listing-calendar.md) |
+| Listing Host | $0.004/request | [airbnb-listing-host.md](endpoints/airbnb-listing-host.md) |
+| Location Autocomplete | $0.004/request | [airbnb-autocomplete.md](endpoints/airbnb-autocomplete.md) |
+
+### AliExpress
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Product Search | $0.004/request | [aliexpress-products.md](endpoints/aliexpress-products.md) |
+| Product Details | $0.005/request | [aliexpress-product.md](endpoints/aliexpress-product.md) |
+| Product Reviews | $0.004/page | [aliexpress-product-reviews.md](endpoints/aliexpress-product-reviews.md) |
+| Product Description | $0.004/request | [aliexpress-product-description.md](endpoints/aliexpress-product-description.md) |
+| Product Shipping | $0.004/request | [aliexpress-product-shipping.md](endpoints/aliexpress-product-shipping.md) |
+| Similar Products | $0.004/page | [aliexpress-product-similar.md](endpoints/aliexpress-product-similar.md) |
+| Store Details | $0.004/request | [aliexpress-store.md](endpoints/aliexpress-store.md) |
+| Deals | $0.004/request | [aliexpress-deals.md](endpoints/aliexpress-deals.md) |
+
+### Ashby
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Company Jobs | $0.004/request | [ashby-company-jobs.md](endpoints/ashby-company-jobs.md) |
+| Job Details | $0.004/request | [ashby-job.md](endpoints/ashby-job.md) |
+
+### Bing
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Web Search | $0.004/request | [bing-search.md](endpoints/bing-search.md) |
+| Image Search | $0.004/page | [bing-images.md](endpoints/bing-images.md) |
+| Video Search | $0.004/page | [bing-videos.md](endpoints/bing-videos.md) |
+| News Search | $0.004/page | [bing-news.md](endpoints/bing-news.md) |
+| Shopping Search | $0.004/request | [bing-shopping.md](endpoints/bing-shopping.md) |
+
+### Booking.com
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Hotel Search | $0.005/request | [booking-hotels.md](endpoints/booking-hotels.md) |
+| Hotel Details | $0.0075/request | [booking-hotel.md](endpoints/booking-hotel.md) |
+| Hotel Reviews | $0.004/page | [booking-hotel-reviews.md](endpoints/booking-hotel-reviews.md) |
+| Hotel Availability | $0.005/request | [booking-hotel-availability.md](endpoints/booking-hotel-availability.md) |
+| Destination Search | $0.004/request | [booking-destinations.md](endpoints/booking-destinations.md) |
+
+### ChatGPT
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Answer | $0.015/request | [chatgpt-answer.md](endpoints/chatgpt-answer.md) |
+
+### Copilot
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Answer | $0.015/request | [copilot-answer.md](endpoints/copilot-answer.md) |
+
+### Douyin
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Video Search | $0.0375/page | [douyin-videos.md](endpoints/douyin-videos.md) |
+| User Search | $0.005/page | [douyin-users.md](endpoints/douyin-users.md) |
+| Video Details | $0.005/request | [douyin-video.md](endpoints/douyin-video.md) |
+| Video Comments | $0.005/page | [douyin-video-comments.md](endpoints/douyin-video-comments.md) |
+| Comment Replies | $0.005/page | [douyin-comment-replies.md](endpoints/douyin-comment-replies.md) |
+| Related Videos | $0.005/request | [douyin-video-related.md](endpoints/douyin-video-related.md) |
+| User Profile | $0.005/request | [douyin-user.md](endpoints/douyin-user.md) |
+| User Videos | $0.005/page | [douyin-user-videos.md](endpoints/douyin-user-videos.md) |
+| Trending Searches | $0.005/request | [douyin-trending.md](endpoints/douyin-trending.md) |
+| Hashtag Details | $0.005/request | [douyin-hashtag.md](endpoints/douyin-hashtag.md) |
+| Music Details | $0.005/request | [douyin-music.md](endpoints/douyin-music.md) |
+
+### eBay
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Item Search | $0.004/request | [ebay-items.md](endpoints/ebay-items.md) |
+| Item Details | $0.005/request | [ebay-item.md](endpoints/ebay-item.md) |
+| Sold Item Details | $0.0075/request | [ebay-item-sold.md](endpoints/ebay-item-sold.md) |
+| Seller Profile | $0.0075/request | [ebay-seller.md](endpoints/ebay-seller.md) |
+| Seller Items | $0.005/page | [ebay-seller-items.md](endpoints/ebay-seller-items.md) |
+| Seller Sales | $0.0075/page | [ebay-seller-sold.md](endpoints/ebay-seller-sold.md) |
+| Daily Deals | $0.004/request | [ebay-deals.md](endpoints/ebay-deals.md) |
+| Categories | $0.004/request | [ebay-categories.md](endpoints/ebay-categories.md) |
+
+### Etsy
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Listing Search | $0.005/page | [etsy-listings.md](endpoints/etsy-listings.md) |
+| Listing Details | $0.005/request | [etsy-listing.md](endpoints/etsy-listing.md) |
+| Listing Reviews | $0.004/page | [etsy-listing-reviews.md](endpoints/etsy-listing-reviews.md) |
+| Shop Details | $0.005/request | [etsy-shop.md](endpoints/etsy-shop.md) |
+| Shop Listings | $0.004/page | [etsy-shop-listings.md](endpoints/etsy-shop-listings.md) |
+| Shop Reviews | $0.004/page | [etsy-shop-reviews.md](endpoints/etsy-shop-reviews.md) |
+| Category Listings | $0.004/page | [etsy-category-listings.md](endpoints/etsy-category-listings.md) |
+| Search Suggestions | $0.004/request | [etsy-autocomplete.md](endpoints/etsy-autocomplete.md) |
+
+### Gemini
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Answer | $0.015/request | [gemini-answer.md](endpoints/gemini-answer.md) |
+
+### Google Ads Transparency
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Advertiser Search | $0.004/page | [googleads-advertisers.md](endpoints/googleads-advertisers.md) |
+| Advertiser Autocomplete | $0.004/request | [googleads-autocomplete.md](endpoints/googleads-autocomplete.md) |
+| Advertiser Details | $0.004/request | [googleads-advertiser.md](endpoints/googleads-advertiser.md) |
+| Advertiser Ads | $0.005/page | [googleads-ads.md](endpoints/googleads-ads.md) |
+| Political Ads | $0.005/page | [googleads-ads-political.md](endpoints/googleads-ads-political.md) |
+| Ad Details | $0.004/request | [googleads-ad.md](endpoints/googleads-ad.md) |
+
+### Google Trends
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Interest Over Time | $0.004/request | [googletrends-interest.md](endpoints/googletrends-interest.md) |
+| Interest by Region | $0.004/request | [googletrends-regions.md](endpoints/googletrends-regions.md) |
+| Related Queries | $0.004/request | [googletrends-related-queries.md](endpoints/googletrends-related-queries.md) |
+| Trending Now | $0.004/request | [googletrends-trending.md](endpoints/googletrends-trending.md) |
+| Realtime Trending | $0.005/request | [googletrends-trending-realtime.md](endpoints/googletrends-trending-realtime.md) |
+| Autocomplete | $0.004/request | [googletrends-autocomplete.md](endpoints/googletrends-autocomplete.md) |
+| Categories | $0.004/request | [googletrends-categories.md](endpoints/googletrends-categories.md) |
+
+### Greenhouse
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Company Jobs | $0.004/request | [greenhouse-company-jobs.md](endpoints/greenhouse-company-jobs.md) |
+| Job Details | $0.004/request | [greenhouse-job.md](endpoints/greenhouse-job.md) |
+
+### Lever
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Company Jobs | $0.004/request | [lever-company-jobs.md](endpoints/lever-company-jobs.md) |
+| Job Details | $0.004/request | [lever-job.md](endpoints/lever-job.md) |
+
+### Naukri
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Job Search | $0.004/request | [naukri-jobs.md](endpoints/naukri-jobs.md) |
+| Job Details | $0.004/request | [naukri-job.md](endpoints/naukri-job.md) |
+| Similar Jobs | $0.004/request | [naukri-job-similar.md](endpoints/naukri-job-similar.md) |
+| Company Details | $0.004/request | [naukri-company.md](endpoints/naukri-company.md) |
+| Company Jobs | $0.004/page | [naukri-company-jobs.md](endpoints/naukri-company-jobs.md) |
+| Search Filters | $0.004/request | [naukri-filters.md](endpoints/naukri-filters.md) |
+| Autocomplete | $0.004/request | [naukri-autocomplete.md](endpoints/naukri-autocomplete.md) |
+
+### Shopify
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Store Details | $0.004/request | [shopify-store.md](endpoints/shopify-store.md) |
+| Store Products | $0.004/page | [shopify-store-products.md](endpoints/shopify-store-products.md) |
+| Product Details | $0.004/request | [shopify-store-product.md](endpoints/shopify-store-product.md) |
+| Product Recommendations | $0.004/request | [shopify-store-product-recommendations.md](endpoints/shopify-store-product-recommendations.md) |
+| Store Collections | $0.004/page | [shopify-store-collections.md](endpoints/shopify-store-collections.md) |
+| Collection Details | $0.004/request | [shopify-store-collection.md](endpoints/shopify-store-collection.md) |
+| Collection Products | $0.004/page | [shopify-store-collection-products.md](endpoints/shopify-store-collection-products.md) |
+| Store Search | $0.004/request | [shopify-store-search.md](endpoints/shopify-store-search.md) |
+| Store Pages | $0.004/page | [shopify-store-pages.md](endpoints/shopify-store-pages.md) |
+| Store Contacts | $0.005/request | [shopify-store-contacts.md](endpoints/shopify-store-contacts.md) |
+
+### Similarweb
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Website Traffic | $0.004/request | [similarweb-website.md](endpoints/similarweb-website.md) |
+| Website Competitors | $0.0075/request | [similarweb-website-competitors.md](endpoints/similarweb-website-competitors.md) |
+| Similar Websites | $0.004/request | [similarweb-website-similar.md](endpoints/similarweb-website-similar.md) |
+| Website AI Traffic | $0.0075/request | [similarweb-website-ai-traffic.md](endpoints/similarweb-website-ai-traffic.md) |
+| Company Details | $0.0075/request | [similarweb-company.md](endpoints/similarweb-company.md) |
+| Top Websites | $0.004/request | [similarweb-top-websites.md](endpoints/similarweb-top-websites.md) |
+| Trending Websites | $0.004/request | [similarweb-trending-websites.md](endpoints/similarweb-trending-websites.md) |
+| Website Categories | $0.0075/request | [similarweb-categories.md](endpoints/similarweb-categories.md) |
+| Search | $0.005/request | [similarweb-search.md](endpoints/similarweb-search.md) |
+| Autocomplete | $0.004/request | [similarweb-autocomplete.md](endpoints/similarweb-autocomplete.md) |
+| App Details | $0.0075/request | [similarweb-app.md](endpoints/similarweb-app.md) |
+| Top Apps | $0.004/request | [similarweb-top-apps.md](endpoints/similarweb-top-apps.md) |
+| Trending Apps | $0.004/request | [similarweb-trending-apps.md](endpoints/similarweb-trending-apps.md) |
+| App Categories | $0.004/request | [similarweb-app-categories.md](endpoints/similarweb-app-categories.md) |
+| Technology Details | $0.0075/request | [similarweb-technology.md](endpoints/similarweb-technology.md) |
+| Browser Market Share | $0.004/request | [similarweb-browser-share.md](endpoints/similarweb-browser-share.md) |
+| Device Market Share | $0.004/request | [similarweb-device-share.md](endpoints/similarweb-device-share.md) |
+| Amazon Top Brands | $0.0075/request | [similarweb-amazon-top-brands.md](endpoints/similarweb-amazon-top-brands.md) |
+| Amazon Categories | $0.0075/request | [similarweb-amazon-categories.md](endpoints/similarweb-amazon-categories.md) |
+| SERP Volatility | $0.0075/request | [similarweb-serp-volatility.md](endpoints/similarweb-serp-volatility.md) |
+
+### TikTok Shop
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Product Search | $0.005/page | [tiktokshop-products.md](endpoints/tiktokshop-products.md) |
+| Product Details | $0.005/request | [tiktokshop-product.md](endpoints/tiktokshop-product.md) |
+| Bulk Product Details | $0.004/request | [tiktokshop-products-bulk.md](endpoints/tiktokshop-products-bulk.md) |
+| Product Reviews | $0.0075/page | [tiktokshop-product-reviews.md](endpoints/tiktokshop-product-reviews.md) |
+| Related Products | $0.005/request | [tiktokshop-product-related.md](endpoints/tiktokshop-product-related.md) |
+| Categories | $0.004/request | [tiktokshop-categories.md](endpoints/tiktokshop-categories.md) |
+| Category Products | $0.004/page | [tiktokshop-category-products.md](endpoints/tiktokshop-category-products.md) |
+| Seller Search | $0.004/request | [tiktokshop-sellers.md](endpoints/tiktokshop-sellers.md) |
+| Seller Profile | $0.004/request | [tiktokshop-seller.md](endpoints/tiktokshop-seller.md) |
+| Seller Products | $0.004/page | [tiktokshop-seller-products.md](endpoints/tiktokshop-seller-products.md) |
+| Best Sellers | $0.005/request | [tiktokshop-best-sellers.md](endpoints/tiktokshop-best-sellers.md) |
+| Deals | $0.005/request | [tiktokshop-deals.md](endpoints/tiktokshop-deals.md) |
+| Flash Sales | $0.005/page | [tiktokshop-flash-sales.md](endpoints/tiktokshop-flash-sales.md) |
+| Recommended Products | $0.0075/request | [tiktokshop-recommended.md](endpoints/tiktokshop-recommended.md) |
+
+### Tripadvisor
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Location Search | $0.012/request | [tripadvisor-locations.md](endpoints/tripadvisor-locations.md) |
+| Hotel Search | $0.012/request | [tripadvisor-hotels.md](endpoints/tripadvisor-hotels.md) |
+| Restaurant Search | $0.012/request | [tripadvisor-restaurants.md](endpoints/tripadvisor-restaurants.md) |
+| Attraction Search | $0.012/request | [tripadvisor-attractions.md](endpoints/tripadvisor-attractions.md) |
+| Location Details | $0.012/request | [tripadvisor-location.md](endpoints/tripadvisor-location.md) |
+| Location Photos | $0.012/page | [tripadvisor-location-photos.md](endpoints/tripadvisor-location-photos.md) |
+| Location Reviews | $0.012/page | [tripadvisor-location-reviews.md](endpoints/tripadvisor-location-reviews.md) |
+
+### Upwork
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Job Search | $0.004/page | [upwork-jobs.md](endpoints/upwork-jobs.md) |
+| Job Details | $0.004/request | [upwork-job.md](endpoints/upwork-job.md) |
+| Search Filters | $0.004/request | [upwork-filters.md](endpoints/upwork-filters.md) |
+
+### Walmart
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Product Search | $0.005/request | [walmart-products.md](endpoints/walmart-products.md) |
+| Product Details | $0.005/request | [walmart-product.md](endpoints/walmart-product.md) |
+| Product Reviews | $0.005/page | [walmart-product-reviews.md](endpoints/walmart-product-reviews.md) |
+
+### Websites
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Page Content | $0.004/request | [website-content.md](endpoints/website-content.md) |
+| Bulk Page Content | $0.004/request | [website-content-bulk.md](endpoints/website-content-bulk.md) |
+| Crawl | $0.004/request | [website-crawl.md](endpoints/website-crawl.md) |
+| URLs | $0.005/request | [website-urls.md](endpoints/website-urls.md) |
+| Structured Data | $0.005/request | [website-structured-data.md](endpoints/website-structured-data.md) |
+| Contact Details | $0.0125/request | [website-contacts.md](endpoints/website-contacts.md) |
+| Tech Stack | $0.004/request | [website-tech-stack.md](endpoints/website-tech-stack.md) |
+| Domain Report | $0.0075/request | [website-report.md](endpoints/website-report.md) |
+| WHOIS | $0.004/request | [website-whois.md](endpoints/website-whois.md) |
+| DNS Records | $0.004/request | [website-dns.md](endpoints/website-dns.md) |
+| Reverse DNS | $0.004/request | [website-reverse-dns.md](endpoints/website-reverse-dns.md) |
+| Hosting Details | $0.004/request | [website-hosting.md](endpoints/website-hosting.md) |
+| DNSSEC Status | $0.004/request | [website-dnssec.md](endpoints/website-dnssec.md) |
+| SSL Certificates | $0.004/request | [website-ssl-certificates.md](endpoints/website-ssl-certificates.md) |
+| Subdomains | $0.004/request | [website-subdomains.md](endpoints/website-subdomains.md) |
+| Domain Availability | $0.004/request | [website-availability.md](endpoints/website-availability.md) |
+| Top-Level Domains | $0.004/request | [website-tlds.md](endpoints/website-tlds.md) |
+| TLD Details | $0.004/request | [website-tld.md](endpoints/website-tld.md) |
+
+### Workable
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Job Search | $0.004/page | [workable-jobs.md](endpoints/workable-jobs.md) |
+| Company Jobs | $0.004/request | [workable-company-jobs.md](endpoints/workable-company-jobs.md) |
+| Job Details | $0.004/request | [workable-job.md](endpoints/workable-job.md) |
+
+### Workday
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Company Directory | $0.004/request | [workday-companies.md](endpoints/workday-companies.md) |
+| Career Site Lookup | $0.004/request | [workday-company-lookup.md](endpoints/workday-company-lookup.md) |
+| Company Details | $0.0075/request | [workday-company.md](endpoints/workday-company.md) |
+| Company Jobs | $0.005/page | [workday-company-jobs.md](endpoints/workday-company-jobs.md) |
+| Company Job Filters | $0.005/request | [workday-company-filters.md](endpoints/workday-company-filters.md) |
+| Job Details | $0.004/request | [workday-job.md](endpoints/workday-job.md) |
+| Similar Jobs | $0.004/request | [workday-job-similar.md](endpoints/workday-job-similar.md) |
+| Countries | $0.004/request | [workday-countries.md](endpoints/workday-countries.md) |
+
+### Xiaohongshu
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| User Search | $0.017/page | [xiaohongshu-users.md](endpoints/xiaohongshu-users.md) |
+| Note Details | $0.017/request | [xiaohongshu-note.md](endpoints/xiaohongshu-note.md) |
+| Note Comments | $0.017/page | [xiaohongshu-note-comments.md](endpoints/xiaohongshu-note-comments.md) |
+| User Profile | $0.017/request | [xiaohongshu-user.md](endpoints/xiaohongshu-user.md) |
+| User Followers | $0.017/page | [xiaohongshu-user-followers.md](endpoints/xiaohongshu-user-followers.md) |
+| User Following | $0.017/page | [xiaohongshu-user-following.md](endpoints/xiaohongshu-user-following.md) |
+| Trending Notes | $0.017/page | [xiaohongshu-trending.md](endpoints/xiaohongshu-trending.md) |
+| Trending Searches | $0.017/request | [xiaohongshu-trending-searches.md](endpoints/xiaohongshu-trending-searches.md) |
+| Search Suggestions | $0.017/request | [xiaohongshu-autocomplete.md](endpoints/xiaohongshu-autocomplete.md) |
+
+### Zillow
+
+| Endpoint | Price | Docs |
+|----------|-------|------|
+| Property Search | $0.005/page | [zillow-properties.md](endpoints/zillow-properties.md) |
+| Map Area Search | $0.005/page | [zillow-properties-by-coordinates.md](endpoints/zillow-properties-by-coordinates.md) |
+| Search by URL | $0.005/page | [zillow-properties-by-url.md](endpoints/zillow-properties-by-url.md) |
+| New Listings | $0.01/request | [zillow-properties-new.md](endpoints/zillow-properties-new.md) |
+| Property Details | $0.0075/request | [zillow-property.md](endpoints/zillow-property.md) |
+| Bulk Property Details | $0.0075/request | [zillow-properties-bulk.md](endpoints/zillow-properties-bulk.md) |
+| Comparable Homes | $0.005/request | [zillow-property-comps.md](endpoints/zillow-property-comps.md) |
+| Listing Agent | $0.005/request | [zillow-property-agent.md](endpoints/zillow-property-agent.md) |
+| Walk and Transit Scores | $0.004/request | [zillow-property-scores.md](endpoints/zillow-property-scores.md) |
+| Home Value History | $0.004/request | [zillow-property-value-history.md](endpoints/zillow-property-value-history.md) |
+| Agent Search | $0.005/request | [zillow-agents.md](endpoints/zillow-agents.md) |
+| Agent Profile | $0.0075/request | [zillow-agent.md](endpoints/zillow-agent.md) |
+| Market Trends | $0.005/request | [zillow-market.md](endpoints/zillow-market.md) |
+| Location Autocomplete | $0.004/request | [zillow-autocomplete.md](endpoints/zillow-autocomplete.md) |
+
 ### Google, Web & Places
 
 | Endpoint | Price | Docs |
@@ -506,6 +842,11 @@ Search real-time data across LinkedIn, Twitter/X, Bluesky, Substack, Facebook, I
 | News Articles | $0.008/request | [news-articles.md](endpoints/news-articles.md) |
 | Forum Posts | $0.008/request | [forum-posts.md](endpoints/forum-posts.md) |
 | AI Mode | $0.005/request | [google-ai-mode.md](endpoints/google-ai-mode.md) |
+| Image Search | $0.004/request | [web-images.md](endpoints/web-images.md) |
+| Short Video Search | $0.004/page | [web-shorts.md](endpoints/web-shorts.md) |
+| Shopping Search | $0.004/request | [web-shopping.md](endpoints/web-shopping.md) |
+| Autocomplete | $0.004/request | [web-autocomplete.md](endpoints/web-autocomplete.md) |
+| AI Overview | $0.004/request | [web-ai-overview.md](endpoints/web-ai-overview.md) |
 | Places Search | $0.01/page | [places-search.md](endpoints/places-search.md) |
 | Place Details | $0.003/request | [places-details.md](endpoints/places-details.md) |
 | Place Reviews | $0.01/page | [places-reviews.md](endpoints/places-reviews.md) |
