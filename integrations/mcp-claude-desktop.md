@@ -4,6 +4,8 @@ Use API Direct as an MCP server in Claude Desktop to search social media and new
 
 ## Option 1: Connectors (Recommended)
 
+[Add API Direct to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=API%20Direct&connectorUrl=https%3A%2F%2Fapidirect.io%2Fmcp) opens Claude with the connector filled in: check the URL, continue and sign in. Or add it by hand:
+
 1. Open Claude Desktop and go to **Settings** > **Connectors**
 2. Click **Add custom connector**
 3. Paste the following URL:
@@ -12,9 +14,9 @@ Use API Direct as an MCP server in Claude Desktop to search social media and new
 https://apidirect.io/mcp
 ```
 
-4. Click **Add**
+4. Continue and add the connector. If Claude asks for a sign-in method, choose **OAuth**
 
-Claude asks you to sign in to API Direct when you connect, or the first time it uses a tool. Log in or create an account, pick the account to bill, and approve.
+Claude then asks you to sign in to API Direct. Log in or create an account, pick the account to bill, and approve.
 
 ## Option 2: Config File
 
