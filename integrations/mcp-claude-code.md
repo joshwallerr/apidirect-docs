@@ -4,13 +4,23 @@ Use API Direct as an MCP server in Claude Code to search social media and news d
 
 ## Setup
 
-Run this command, replacing `YOUR_API_KEY` with your key from the [API Keys](https://apidirect.io/dashboard/keys) page:
+Run this command:
 
 ```bash
-claude mcp add --transport http apidirect "https://apidirect.io/mcp?token=YOUR_API_KEY"
+claude mcp add --transport http apidirect https://apidirect.io/mcp
 ```
 
+Then sign in. In Claude Code, run `/mcp`, choose **apidirect** and follow the steps in your browser: log in to API Direct or create an account, pick the account to bill, and approve. `claude mcp login apidirect` does the same from your shell.
+
 That's it. Claude Code can now use every API Direct endpoint: social media, ecommerce, travel, real estate, reviews, jobs, app stores, company and website data, AI answers, forums and news.
+
+### Using an API key instead
+
+To connect without signing in, send a key from the [API Keys](https://apidirect.io/dashboard/keys) page in a header:
+
+```bash
+claude mcp add --transport http apidirect https://apidirect.io/mcp --header "X-API-Key: YOUR_API_KEY"
+```
 
 ## Usage
 
@@ -39,7 +49,7 @@ claude mcp remove apidirect
 
 ## Troubleshooting
 
-**"No API key provided"** — Make sure the `?token=` parameter is included in the URL.
+**"needs you to sign in"** — Run `/mcp`, choose **apidirect** and authenticate, or run `claude mcp login apidirect`.
 
 **"Invalid API key"** — Double-check your API key in the [dashboard](https://apidirect.io/dashboard/keys). Keys start with `ak_live_`.
 

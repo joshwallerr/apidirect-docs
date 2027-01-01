@@ -10,7 +10,10 @@ Create or edit `.cursor/mcp.json` in your project root:
 {
   "mcpServers": {
     "apidirect": {
-      "url": "https://apidirect.io/mcp?token=YOUR_API_KEY"
+      "url": "https://apidirect.io/mcp",
+      "headers": {
+        "X-API-Key": "YOUR_API_KEY"
+      }
     }
   }
 }
@@ -36,7 +39,7 @@ All API Direct endpoints are available as MCP tools. This includes search across
 
 ## Troubleshooting
 
-**"No API key provided"** — Make sure the `?token=` parameter is included in the URL.
+**Asked to sign in, or a 401 error** — Make sure the `X-API-Key` header is in the config.
 
 **"Invalid API key"** — Double-check your API key in the [dashboard](https://apidirect.io/dashboard/keys). Keys start with `ak_live_`.
 

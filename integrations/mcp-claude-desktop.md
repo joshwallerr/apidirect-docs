@@ -6,17 +6,19 @@ Use API Direct as an MCP server in Claude Desktop to search social media and new
 
 1. Open Claude Desktop and go to **Settings** > **Connectors**
 2. Click **Add custom connector**
-3. Paste the following URL, replacing `YOUR_API_KEY` with your key from the [API Keys](https://apidirect.io/dashboard/keys) page:
+3. Paste the following URL:
 
 ```
-https://apidirect.io/mcp?token=YOUR_API_KEY
+https://apidirect.io/mcp
 ```
 
 4. Click **Add**
 
+Claude asks you to sign in to API Direct when you connect, or the first time it uses a tool. Log in or create an account, pick the account to bill, and approve.
+
 ## Option 2: Config File
 
-If you prefer manual configuration, add API Direct to your `claude_desktop_config.json`:
+If you prefer manual configuration with an API key, add API Direct to your `claude_desktop_config.json`:
 
 **macOS:** `~/Library/Application Support/Claude/claude_desktop_config.json`
 
@@ -27,7 +29,10 @@ If you prefer manual configuration, add API Direct to your `claude_desktop_confi
   "mcpServers": {
     "apidirect": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://apidirect.io/mcp?token=YOUR_API_KEY"]
+      "args": ["-y", "mcp-remote", "https://apidirect.io/mcp", "--header", "X-API-Key:${API_DIRECT_API_KEY}"],
+      "env": {
+        "API_DIRECT_API_KEY": "YOUR_API_KEY"
+      }
     }
   }
 }
@@ -53,7 +58,7 @@ All API Direct endpoints are available as MCP tools. This includes search across
 
 ## Troubleshooting
 
-**"No API key provided"** — Make sure the `?token=` parameter is included in the URL.
+**Asked to sign in again** — The connection was disconnected or has expired. Open **Settings** > **Connectors** and connect API Direct again.
 
 **"Invalid API key"** — Double-check your API key in the [dashboard](https://apidirect.io/dashboard/keys). Keys start with `ak_live_`.
 

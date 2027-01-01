@@ -33,7 +33,7 @@ All API Direct endpoints are available as MCP tools. This includes search across
 
 ## Troubleshooting
 
-**"No API key provided"** — Make sure the `?token=` parameter is included in the URL.
+**Asked to sign in, or a 401 error** — Make sure the `?token=` parameter is included in the URL.
 
 **"Invalid API key"** — Double-check your API key in the [dashboard](https://apidirect.io/dashboard/keys). Keys start with `ak_live_`.
 
